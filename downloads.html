@@ -1,0 +1,9 @@
+---
+layout: default
+title: Downloads
+description: Free tools, guides and source code, each with its size and licence.
+permalink: /downloads/
+---
+<header class="phead"><div class="in"><h1>Downloads</h1><p class="lead">Free tools, guides and source code. Small files come from this site or GitHub, and large ones from MEGA.</p></div></header>
+<div class="in"><ul class="dls">{% assign ds = site.downloads | sort: "order" %}{% for d in ds %}{% include dl.html d=d %}{% endfor %}</ul>
+<p class="note">Not sure what a file does? Each tool has its own page under <a href="{{ '/tools/' | relative_url }}">Tools</a>.</p></div>

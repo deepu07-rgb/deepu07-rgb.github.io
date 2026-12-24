@@ -1,0 +1,24 @@
+{%- comment -%} One plot in the city. The nth theme in _themes (by "order") stands here, and each of its tools lights a window. Spare plots hold a plain house. {%- endcomment -%}
+{%- assign cityset = site.themes | where_exp: "t", "t.color != 'fort'" | sort: "order" -%}
+{%- assign t = cityset[include.n] -%}
+{%- assign x = include.x -%}{%- assign y = include.y -%}{%- assign w = include.w -%}{%- assign h = 156 -%}{%- assign c = "a" -%}
+{%- if t -%}{%- case t.color -%}{%- when "red" -%}{%- assign c = "o" -%}{%- when "yellow" -%}{%- assign c = "y" -%}{%- when "teal" -%}{%- assign c = "z" -%}{%- else -%}{%- assign c = "q" -%}{%- endcase -%}{%- else -%}{%- assign h = 52 -%}{%- assign w = 48 -%}{%- endif -%}
+{%- assign hw = w | divided_by: 2 -%}
+{%- assign xl = x | minus: w -%}{%- assign xr = x | plus: w -%}{%- assign yb = y | plus: hw -%}
+{%- assign yt = y | minus: h -%}{%- assign ybt = yb | minus: h -%}{%- assign yk = yt | minus: hw -%}
+{%- if t -%}{%- include members.html t=t -%}{%- assign lit = members.size -%}{%- assign half = lit | plus: soon -%}
+<a class="lm lm-theme" href="{{ t.url | relative_url }}" data-theme="{{ key }}" data-name="{{ t.title | escape }}" data-note="{{ t.tagline | escape }}" data-status="{% include count.html t=t %}" data-go="Look inside" aria-label="{{ t.title | escape }}. {% include count.html t=t %}. {{ t.tagline | escape }}">{%- endif %}
+<polygon class="{{ c }}l" points="{{ xl }} {{ y }} {{ x }} {{ yb }} {{ x }} {{ ybt }} {{ xl }} {{ yt }}"/><polygon class="{{ c }}r" points="{{ x }} {{ yb }} {{ xr }} {{ y }} {{ xr }} {{ yt }} {{ x }} {{ ybt }}"/>
+{%- if t -%}{%- assign spots = "L1,1|R1,0|L0,1|R0,0|R1,1|L1,0|R0,1|L0,0|L2,1|R2,0|R2,1|L2,0|L3,1|R3,0|R3,1|L3,0" | split: "|" -%}
+{%- for s in spots -%}{%- assign f = s | slice: 0 -%}{%- assign r = s | slice: 1 | plus: 0 -%}{%- assign col = s | slice: 3 | plus: 0 -%}
+{%- assign bx = w | times: col | divided_by: 2 | plus: w | minus: hw | minus: hw -%}{%- assign q4 = w | divided_by: 4 -%}{%- assign bx = bx | plus: q4 -%}{%- assign sl = bx | divided_by: 2 -%}{%- assign ry = r | times: 35 | plus: 38 -%}
+{%- assign k = "wo" -%}{%- if forloop.index <= lit -%}{%- assign k = "wq" -%}{%- elsif forloop.index <= half -%}{%- assign k = "ws" -%}{%- endif -%}
+{%- if f == "L" -%}{%- assign X = xl | plus: bx | minus: 8 -%}{%- assign Y = yt | plus: sl | plus: ry | minus: 4 -%}<path class="{{ k }}" d="M{{ X }} {{ Y }}v-15q8-8 16 8v15z"/>
+{%- else -%}{%- assign X = x | plus: bx | minus: 8 -%}{%- assign Y = ybt | minus: sl | plus: ry | plus: 4 -%}<path class="{{ k }}" d="M{{ X }} {{ Y }}v-15q8-16 16-8v15z"/>{%- endif -%}
+{%- endfor -%}{%- endif -%}
+<polygon class="{{ c }}t" points="{{ xl }} {{ yt }} {{ x }} {{ ybt }} {{ xr }} {{ yt }} {{ x }} {{ yk }}"/>
+{%- assign r1 = w | minus: 10 -%}{%- assign r2 = r1 | divided_by: 2 -%}<path class="{{ c }}r" opacity=".5" d="M{{ x | minus: r1 }} {{ yt }}L{{ x }} {{ yt | minus: r2 }}L{{ x | plus: r1 }} {{ yt }}L{{ x }} {{ yt | minus: r2 | plus: 7 }}Z"/>
+{%- if t -%}
+{%- if soon > 0 -%}<path class="sc" d="M{{ x | plus: 20 }} {{ yt | plus: 6 }}V{{ yk | minus: 44 }}M{{ x | minus: 6 }} {{ yk | minus: 40 }}H{{ x | plus: 62 }}M{{ x | plus: 20 }} {{ yk | minus: 54 }}L{{ x | minus: 6 }} {{ yk | minus: 40 }}M{{ x | plus: 20 }} {{ yk | minus: 54 }}L{{ x | plus: 62 }} {{ yk | minus: 40 }}M{{ x | plus: 56 }} {{ yk | minus: 40 }}v22"/>{%- endif -%}
+{%- assign sw = t.title.size | times: 56 | divided_by: 10 | plus: 16 -%}{%- assign sx = x | minus: 24 -%}
+<g class="sign" transform="translate({{ sx }} {{ yk | plus: 16 }})"><path class="pole" d="M0 0V22"/><rect class="plate" x="-{{ sw }}" y="-32" width="{{ sw | times: 2 }}" height="34" rx="5"/><text y="-8" text-anchor="middle">{{ t.title }}</text></g></a>{%- endif -%}

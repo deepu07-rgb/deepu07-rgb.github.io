@@ -1,0 +1,9 @@
+---
+layout: default
+title: Library
+description: Blog posts and reports on public finance, messy office data and building software that works offline.
+permalink: /library/
+---
+<header class="phead"><div class="in"><h1>Library</h1><p class="lead">Blog posts and longer reports on public finance, messy office data and building software that works offline.</p>
+{% assign all = site.posts | concat: site.reports | sort: "date" | reverse %}{% if all.size > 0 %}<div class="chips" id="tagChips" role="group" aria-label="Show"><button type="button" aria-pressed="true" data-f="">All</button><button type="button" aria-pressed="false" data-f="Blog">Blog</button><button type="button" aria-pressed="false" data-f="Report">Reports</button></div>{% endif %}</div></header>
+<div class="in">{% if all.size == 0 %}<p>Nothing on the shelves yet. New posts and reports will appear here, and in the <a href="{{ '/feed.xml' | relative_url }}">blog feed</a>.</p>{% endif %}<ul class="entries" id="postList">{% for p in all %}{% include entry.html p=p %}{% endfor %}</ul></div>

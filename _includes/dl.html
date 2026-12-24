@@ -1,0 +1,2 @@
+{%- assign d = include.d -%}{%- assign has = false -%}{%- if d.repo or d.file or d.mega != "" and d.mega -%}{%- assign has = true -%}{%- endif -%}
+<li class="dl" data-type="{{ d.type }}"><div><b>{{ d.title }}</b><span>{{ d.text }}</span><small>{{ d.type }} · {{ d.format }}{% if d.size and d.size != "" %} · {{ d.size }}{% endif %}{% if d.licence %} · {{ d.licence }}{% endif %}</small></div><div class="btns">{% if has %}{% include buttons.html t=d short=true %}{% else %}<span class="btn off">Coming soon</span>{% endif %}</div></li>

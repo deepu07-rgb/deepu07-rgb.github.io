@@ -1,0 +1,18 @@
+---
+layout: default
+title: CV
+description: Neeraj Purohit's CV. Public finance and administration in Jodhpur since 2006, education, skills and tools built.
+permalink: /cv/
+body: cvpage
+---
+{% assign cv = site.data.cv %}
+<div class="desktop"><div class="in cvbar"><p><a href="{{ '/' | relative_url }}">Back to the city</a></p><div class="btns"><button type="button" class="btn" id="printCv">Save as PDF {% include icon.html n="down" %}</button><a class="btn alt" href="{{ site.linkedin }}">LinkedIn {% include icon.html n="out" %}</a></div></div>
+<article class="ledger"><div class="sheet">
+<header><div><h1>{{ site.name }}</h1><p class="role">{{ cv.headline }}</p><p class="where">{{ cv.place }}{% if site.email != "" %} · <a href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %} · <a href="{{ site.linkedin }}">{{ site.linkedin | remove: "https://www." }}</a></p></div>{% if site.photo != "" %}<img src="{{ site.photo | relative_url }}" alt="{{ site.name }}">{% endif %}</header>
+<p class="sum">{{ cv.summary }}</p>
+<section><h2>Experience</h2>{% for j in cv.experience %}<div class="row"><p class="yr">{{ j.years }}</p><div><h3>{{ j.title }}</h3><p class="pl0">{{ j.place }}</p><ul>{% for p in j.points %}<li>{{ p }}</li>{% endfor %}</ul></div></div>{% endfor %}</section>
+<section><h2>Software I build</h2>{% assign hs = site.themes | sort: "order" %}{% for h in hs %}{% include members.html t=h %}{% if members.size > 0 or h.color == "fort" %}<div class="row"><p class="yr">{{ h.title }}</p><div><p>{% if members.size > 0 %}{% for m in members %}<a href="{{ m.url | relative_url }}">{{ m.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}. {% else %}Being built now. {% endif %}{{ h.tagline }}</p></div></div>{% endif %}{% endfor %}</section>
+<section><h2>Education</h2>{% for e in cv.education %}<div class="row"><p class="yr">{{ e.years }}</p><div><h3>{{ e.title }}</h3><p class="pl0">{{ e.place }}</p></div></div>{% endfor %}</section>
+<section><h2>Skills</h2>{% for g in site.data.skills %}<div class="row"><p class="yr">{{ g.name }}</p><div><p>{% for s in g.items %}{{ s.name }}{% unless forloop.last %}, {% endunless %}{% endfor %}</p></div></div>{% endfor %}<div class="row"><p class="yr">Languages</p><div><p>{{ cv.languages }}</p></div></div></section>
+{% if cv.hobbies.size > 0 %}<section><h2>Outside work</h2><div class="row"><p class="yr">Hobbies</p><div><p>{{ cv.hobbies | join: ", " }}</p></div></div></section>{% elsif site.show_waiting %}<section class="wait"><h2>Outside work</h2><p>Hobbies go here, from _data/cv.yml.</p></section>{% endif %}
+</div></article></div>

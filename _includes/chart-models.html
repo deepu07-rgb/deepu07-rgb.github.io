@@ -1,0 +1,6 @@
+<figure class="chart" id="models" data-view="rules">
+<figcaption><b>Questions read correctly, out of 44</b><span class="seg" role="group" aria-label="Choose what to compare"><button type="button" data-v="rules" aria-pressed="true">Rules first, then the model</button><button type="button" data-v="alone" aria-pressed="false">Model alone</button></span></figcaption>
+{% assign rows = "Gemma 3 4B,44,38|Qwen3-4B,43,39|Qwen3-8B,42,36|IBM Granite 4.0 Micro,42,37|Llama 3.2 3B,42,26|Qwen2.5-3B,41,30|Phi-4-mini,41,28|SmolLM3-3B,41,28|Qwen3-1.7B,41,21|Qwen2.5-1.5B,41,18" | split: "|" %}
+<ul>{% for r in rows %}{% assign c = r | split: "," %}<li data-rules="{{ c[1] }}" data-alone="{{ c[2] }}"><span>{{ c[0] }}</span><i><u style="width:{{ c[1] | times: 100.0 | divided_by: 44 | round: 1 }}%"></u></i><b>{{ c[1] }}</b></li>{% endfor %}</ul>
+<p class="note">Rules with no model at all: 36 right, 8 refused, none wrong. Source: the test results in Stellura's own documentation.</p>
+</figure>

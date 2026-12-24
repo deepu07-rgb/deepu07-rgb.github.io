@@ -1,0 +1,49 @@
+# ─────────────────────────────────────────────────────────────
+#  SITE SETTINGS. This is the only file to edit when your address,
+#  GitHub username, name or contact details change.
+# ─────────────────────────────────────────────────────────────
+
+name: Neeraj Purohit
+title: Neeraj Purohit
+tagline: Public finance and offline software
+description: >-
+  Neeraj Purohit has worked in public finance and administration in Jodhpur since 2006
+  and builds offline-first tools for offices. Free downloads, notes and reports.
+
+# Your GitHub username. Every GitHub link on the site uses it.
+github_username: deepu07-rgb
+
+# The site's address, with no slash at the end.
+url: https://deepu07-rgb.github.io   # becomes https://neerajpurohit.in once the domain is connected
+baseurl: ""
+
+# Contact. Leave a line empty ("") and it disappears from the site.
+email: ""
+linkedin: https://www.linkedin.com/in/neeraj-purohit-a6985a114
+photo: ""            # for example /assets/img/neeraj.jpg
+
+# true shows a note where something is still missing, such as hobbies on the CV.
+show_waiting: false
+
+# ─── You should not need to change anything below this line ───
+lang: en-IN
+timezone: Asia/Kolkata
+future: true
+permalink: /library/:title/
+social:
+  name: Neeraj Purohit
+  links:
+    - https://www.linkedin.com/in/neeraj-purohit-a6985a114
+collections:
+  themes: { output: true, permalink: "/themes/:name/" }
+  tools: { output: true, permalink: "/tools/:name/" }
+  reports: { output: true, permalink: "/library/:name/" }
+  downloads: { output: false }
+defaults:
+  - { scope: { path: "" }, values: { image: /assets/img/social.png } }
+  - { scope: { path: "", type: themes }, values: { layout: theme } }
+  - { scope: { path: "", type: tools }, values: { layout: tool, status: ready } }
+  - { scope: { path: "", type: posts }, values: { layout: article, kind: Blog } }
+  - { scope: { path: "", type: reports }, values: { layout: article, kind: Report } }
+plugins: [jekyll-seo-tag, jekyll-sitemap, jekyll-feed]
+exclude: [README.md, HOW-TO-UPDATE.md, templates]

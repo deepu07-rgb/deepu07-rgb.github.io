@@ -1,0 +1,7 @@
+{%- assign ft = site.themes | where: "color", "fort" | first -%}
+{%- if ft -%}{%- include members.html t=ft -%}<a class="lm lm-theme" href="{{ ft.url | relative_url }}" data-theme="{{ key }}" data-name="{{ ft.title | escape }}" data-note="{{ ft.tagline | escape }}" data-status="{% include count.html t=ft %}" data-go="Look inside" aria-label="{{ ft.title | escape }}. {% include count.html t=ft %}. {{ ft.tagline | escape }}">
+<rect class="hit" x="872" y="60" width="480" height="280"/>
+{%- assign wx = "984,1150,1040,1230,1300,900,1080,1200" | split: "," -%}{%- assign half = members.size | plus: soon -%}{%- for q in wx -%}{%- if forloop.index <= members.size -%}<path class="wq" d="M{{ q }} 304v-15q7-11 14 0v15z"/>{%- elsif forloop.index <= half -%}<path class="ws" d="M{{ q }} 304v-15q7-11 14 0v15z"/>{%- endif -%}{%- endfor -%}
+{%- if soon > 0 -%}<path class="sc" d="M1236 224V52M1246 224V52M1236 208l10-14l-10-14l10-14l-10-14l10-14l-10-14l10-14l-10-14l10-14M1168 58H1330M1241 34L1168 58M1241 34L1330 58M1241 34V58M1186 58V92"/>{%- endif -%}
+{%- assign sw = ft.title.size | times: 56 | divided_by: 10 | plus: 16 -%}
+<g class="sign" transform="translate(1066 44)"><path class="pole" d="M0 0V40"/><rect class="plate" x="-{{ sw }}" y="-32" width="{{ sw | times: 2 }}" height="34" rx="5"/><text y="-8" text-anchor="middle">{{ ft.title }}</text></g></a>{%- endif -%}

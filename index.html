@@ -1,0 +1,33 @@
+---
+layout: default
+body: home
+---
+<section class="hero" id="hero">
+<div class="in say"><h1>20 years of public finance, now built into software</h1>
+<p>I look after a ₹300 crore budget in Jodhpur and build tools that work offline, in Hindi and English. Every lit window in this city is one of them.</p>
+<div class="btns"><a class="btn" href="{{ '/tools/' | relative_url }}">See the tools {% include icon.html n="go" %}</a><a class="btn alt" href="{{ '/cv/' | relative_url }}">My CV</a></div></div>
+<div class="pan" id="pan" tabindex="-1">{% include city.html %}</div>
+</section>
+<div class="strip"><div class="in"><p id="read" aria-live="polite"><b id="rName">Jodhpur</b> <i class="st" id="rStat" hidden></i> <span id="rNote">Choose a building to look inside.</span></p><a class="btn" id="rGo" href="{{ '/tools/' | relative_url }}">Open</a></div></div>
+{% assign hs = site.themes | sort: "order" %}
+<dialog class="drawer" id="inside" aria-labelledby="inTitle"><div class="dhead"><div><h2 id="inTitle"></h2><p id="inNote"></p></div><button type="button" data-close aria-label="Close">{% include icon.html n="close" %}</button></div><div id="inBody"></div></dialog>
+{% for h in hs %}{% assign hk = h.url | split: "/" | last %}<template id="in-{{ hk }}">{% include inside.html t=h %}</template>{% endfor %}
+<section class="in work"><h2>What the buildings hold</h2><p class="lead">New tools move into these buildings as they're finished. Pictures are drawings with sample data.</p>
+<div class="shows">{% for h in hs %}{% assign hk = h.url | split: "/" | last %}<article class="show"><a class="art" href="{{ h.url | relative_url }}" data-theme="{{ hk }}" tabindex="-1" aria-hidden="true">{% capture a %}art/{{ h.art }}.html{% endcapture %}{% include {{ a }} %}</a><div><h3><a href="{{ h.url | relative_url }}" data-theme="{{ hk }}">{{ h.title }}</a></h3><p>{{ h.tagline }}</p><small>{% include count.html t=h %}</small></div></article>{% endfor %}</div></section>
+<section class="desk" id="desk"><div class="in">
+<h2>The finance desk</h2><p class="lead">Three small instruments that work with your own figures. They run in your browser and send nothing anywhere.</p>
+<div class="fy"><p><b id="fyBig">Financial year</b><span id="fySmall">1 April to 31 March</span></p><div class="months" id="months" role="img" aria-label="The financial year, April to March"></div></div>
+<div class="inst">
+<form id="pace" class="panel"><h3>Is the budget on pace?</h3>
+<div class="fld"><label for="bud">Budget for the year, ₹ crore</label><input id="bud" inputmode="decimal" value="100"></div>
+<div class="fld"><label for="spent">Spent so far, ₹ crore</label><input id="spent" inputmode="decimal" value="58"></div>
+<div class="gauge" aria-hidden="true"><i id="gSpent"></i><u id="gYear"></u></div><p class="gkey"><span>Spent <b id="kSpent"></b></span><span>Year gone <b id="kYear"></b></span></p>
+<output id="paceOut" for="bud spent"></output></form>
+<form id="amt" class="panel"><h3>Read a messy amount</h3>
+<div class="fld"><label for="raw">Type an amount the way registers write it</label><input id="raw" value="2.5 लाख" autocomplete="off"></div>
+<div class="chips small" id="egs"><button type="button">₹1,00,000/-</button><button type="button">१२,५००</button><button type="button">3 करोड़ 20 लाख</button><button type="button">Rs. 45 thousand</button></div>
+<output id="amtOut" for="raw"><b>₹2,50,000</b></output></form>
+</div></div></section>
+{% assign n = site.posts.size | plus: site.reports.size %}{% if n > 0 %}<section class="in"><h2>From the library</h2><ul class="entries">{% for p in site.posts limit:3 %}{% include entry.html p=p %}{% endfor %}{% assign rs = site.reports | sort: "date" | reverse %}{% for p in rs limit:1 %}{% include entry.html p=p %}{% endfor %}</ul><p class="more"><a href="{{ '/library/' | relative_url }}">Everything in the library</a></p></section>{% endif %}
+<section class="band blue"><div class="in cols"><div><h2>Two decades at the desk</h2><p class="lead">From salary bills in 2006 to a ₹300 crore budget for more than 3,000 staff today.</p><div class="btns"><a class="btn" href="{{ '/cv/' | relative_url }}">Read my CV {% include icon.html n="go" %}</a></div></div>
+<ol class="road">{% assign ex = site.data.cv.experience | reverse %}{% for j in ex %}<li><time>{{ j.years | slice: 0, 4 }}</time><div><h3>{{ j.title }}</h3></div></li>{% endfor %}</ol></div></section>

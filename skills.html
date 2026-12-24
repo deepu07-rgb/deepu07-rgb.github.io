@@ -1,0 +1,11 @@
+---
+layout: default
+title: Skills
+description: Finance, data, software and security skills, each with where it has been used.
+permalink: /skills/
+body: sky
+---
+<section class="sky"><div class="in"><h1>Skills</h1><p class="lead">At festival time the sky over Jodhpur fills with kites. These are my skills: choose one to see where I've used it.</p>
+<div class="flock" id="flock">{% for g in site.data.skills %}<section class="flight f{{ forloop.index }}"><svg class="strings" aria-hidden="true"></svg><ul>{% for s in g.items %}<li><button type="button" data-use="{{ s.use | escape }}" aria-pressed="false"><svg viewBox="0 0 60 76" aria-hidden="true"><path class="k1" d="M30 2L56 31L30 64L4 31Z"/><path class="k2" d="M30 2L56 31L30 64Z"/><path class="k3" d="M30 2V64M4 31Q30 18 56 31"/><path class="k4" d="M30 64l-9 11h18z"/></svg><span>{{ s.name }}</span></button></li>{% endfor %}</ul>
+<div class="base"><svg viewBox="0 0 200 90" aria-hidden="true"><path class="al" d="M20 34L100 62V90L20 90Z"/><path class="ar" d="M180 34L100 62V90L180 90Z"/><path class="at" d="M20 34L100 6L180 34L100 62Z"/><path class="wq" d="M48 82v-14q8-8 16 6v8zM136 82v-8q8-14 16-6v14z"/></svg><h2>{{ g.name }}</h2></div></section>{% endfor %}</div></div></section>
+<div class="strip low"><div class="in"><p aria-live="polite"><b id="kName">I work in Hindi and English</b> <span id="kUse">Choose a kite to see where that skill has been used.</span></p><a class="btn" href="{{ '/cv/' | relative_url }}">See my CV</a></div></div>

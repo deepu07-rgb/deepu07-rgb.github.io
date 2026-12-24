@@ -1,0 +1,1 @@
+{%- assign p = include.p -%}<li class="entry" data-tags="{{ p.kind }}"><a href="{{ p.url | relative_url }}"><time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%-d %b %Y" }}</time><span><b>{{ p.title }}</b><span>{{ p.description }}</span></span><span class="marks"><i>{{ p.kind }}</i>{% if p.draft %}<i class="st st-building">Draft</i>{% endif %}</span></a></li>

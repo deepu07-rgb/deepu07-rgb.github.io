@@ -1,0 +1,5 @@
+{%- assign t = include.t -%}
+{%- if t.play -%}<a class="btn" href="{{ t.play | relative_url }}">Play it {% include icon.html n="go" %}</a>{%- endif -%}
+{%- if t.file -%}<a class="btn" href="{{ t.file | relative_url }}" download>Download {% include icon.html n="down" %}</a>{%- endif -%}
+{%- if t.mega and t.mega != "" -%}<a class="btn" href="{{ t.mega }}">Download from MEGA {% include icon.html n="down" %}</a>{%- endif -%}
+{%- if t.repo -%}<a class="btn{% if t.play or t.file %} alt{% endif %}" href="https://github.com/{{ site.github_username }}/{{ t.repo }}">{% if include.short %}GitHub{% else %}See it on GitHub{% endif %} {% include icon.html n="out" %}</a>{%- endif -%}

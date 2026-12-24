@@ -1,0 +1,6 @@
+{%- comment -%} Sets "members": the tools inside include.t (a theme), released ones first. {%- endcomment -%}
+{%- assign key = include.t.url | split: "/" | last -%}
+{%- assign members = site.tools | where: "theme", key | sort: "order" -%}
+{%- if include.t.catch_all -%}{%- assign known = "|" -%}{%- for h in site.themes -%}{%- assign hk = h.url | split: "/" | last -%}{%- assign known = known | append: hk | append: "|" -%}{%- endfor -%}
+{%- for x in site.tools -%}{%- assign tk = x.theme | default: "none" | prepend: "|" | append: "|" -%}{%- unless known contains tk -%}{%- assign members = members | push: x -%}{%- endunless -%}{%- endfor -%}{%- endif -%}
+{%- assign soon = include.t.coming.size | default: 0 -%}

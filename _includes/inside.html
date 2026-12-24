@@ -1,0 +1,6 @@
+{%- comment -%} The rooms inside one building: a floor for each tool, then what is being built. {%- endcomment -%}
+{%- assign th = include.t -%}{%- include members.html t=th -%}
+<div class="house c-{{ th.color }}"><div class="roof" aria-hidden="true"></div><div class="shaft" aria-hidden="true"><i class="lift"></i></div>
+<ul class="floors">{% for m in members %}<li class="floor"><a class="room" href="{{ m.url | relative_url }}" tabindex="-1" aria-hidden="true">{% if m.screenshot %}<img src="{{ m.screenshot | relative_url }}" alt="">{% elsif m.art %}{% capture a %}art/{{ m.art }}.html{% endcapture %}{% include {{ a }} %}{% else %}{% include art/bench.html %}{% endif %}</a>
+<div><h3><a href="{{ m.url | relative_url }}">{{ m.title }}</a></h3><p>{{ m.tagline }}</p><p class="tags"><span class="st st-{{ m.status }}">{{ site.data.labels[m.status] }}</span><span>{{ m.kind }}</span></p><div class="btns">{% include buttons.html t=m short=true %}<a class="btn alt" href="{{ m.url | relative_url }}">Details</a></div></div></li>{% endfor %}
+{% for c in th.coming %}<li class="floor soon"><div class="room" aria-hidden="true"></div><div><h3>{{ c }}</h3><p class="tags"><span class="st st-building">Being built</span></p></div></li>{% endfor %}</ul></div>

@@ -1,0 +1,39 @@
+# Everything on the CV page. Keep your phone number, home address and date of birth off it: the page is public.
+headline: Finance and administration professional
+place: Jodhpur, Rajasthan, India
+summary: >-
+  Twenty years in public finance, from salary bills to a ₹300 crore budget covering more than 3,000 staff.
+  Alongside it I build software that works offline, in Hindi and English, for the kind of offices I know from the inside.
+
+experience:
+  - years: 2020 to now
+    title: Assistant Administrative Officer, Finance and Administration
+    place: Police Commissioner's Office, Jodhpur
+    points:
+      - Manage a ₹300 crore budget covering more than 3,000 staff
+      - Handle daily reporting, audit compliance and expenditure control
+  - years: 2014 to 2020
+    title: Senior Assistant
+    place: Rajasthan Police Department
+    points:
+      - Prepared financial proposals and found land and buildings for new police stations
+      - Brought about 300 new recruits on board
+  - years: 2006 to 2014
+    title: Junior Assistant
+    place: Rajasthan Police Department
+    points:
+      - Processed salaries for more than 1,000 employees, with tax deductions
+      - Handled work orders and vendor payments
+
+education:
+  - { title: "Course in Debt Sustainability Analysis", place: edX, years: "2017" }
+  - { title: "PG Diploma, Urban Environmental Management and Law", place: National Law University Delhi, years: 2014 to 2015 }
+  - { title: "MBA, Finance", place: Jai Narain Vyas University, years: 2010 to 2012 }
+  - { title: "PG Diploma, Banking and Insurance", place: Jai Narain Vyas University, years: 2009 to 2010 }
+  - { title: "B.Com", place: Jai Narain Vyas University, years: 2005 to 2008 }
+
+languages: Hindi and English
+
+# Add hobbies as a list, one per line, like:   - Kite flying
+# While the list is empty the section stays off the live site.
+hobbies: []

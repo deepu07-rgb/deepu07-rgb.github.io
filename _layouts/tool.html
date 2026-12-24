@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{% assign st = page.status %}
+<article class="tool">
+<header class="phead s-{{ st }}"><div class="in{% if page.art %} two{% endif %}">
+<div>{% assign home = nil %}{% for h in site.themes %}{% assign hk = h.url | split: "/" | last %}{% if hk == page.theme %}{% assign home = h %}{% endif %}{% endfor %}{% unless home %}{% assign home = site.themes | where: "catch_all", true | first %}{% endunless %}<p class="crumb"><a href="{{ home.url | relative_url }}">{{ home.title }}</a></p>
+<h1>{% if page.logo %}<img src="{{ page.logo | relative_url }}" alt="" width="52" height="52">{% endif %}{{ page.title }}</h1>
+<p class="lead">{{ page.tagline }}</p>
+<p class="tags"><span class="st st-{{ st }}">{{ site.data.labels[st] }}</span><span>{{ page.kind }}</span></p>
+<div class="btns">{% include buttons.html t=page %}</div></div>
+{% if page.art %}<figure class="art">{% if page.screenshot %}<img src="{{ page.screenshot | relative_url }}" alt="{{ page.title }} on screen">{% else %}{% capture a %}art/{{ page.art }}.html{% endcapture %}{% include {{ a }} %}<figcaption>A drawing with sample data, not a screenshot.</figcaption>{% endif %}</figure>{% endif %}
+</div></header>
+<div class="in body2">
+<div class="prose">
+{% if page.points %}<h2>What it does</h2><ul class="ticks">{% for p in page.points %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
+{% if page.problem %}<h2>Why I built it</h2><p>{{ page.problem }}</p><p>{{ page.built }}</p><p>{{ page.result }}</p>{% endif %}
+{{ content }}
+{% if st == "building" %}<h2>Where it stands</h2><p>This one is still being built and tested. I'll add details and a download here when it's ready for other people to use.</p>{% endif %}
+</div>
+<aside class="facts"><h2>Details</h2><dl><dt>Status</dt><dd>{{ site.data.labels[st] }}</dd>{% if page.availability %}<dt>How to get it</dt><dd>{{ page.availability }}</dd>{% endif %}{% if page.runs_on %}<dt>Runs on</dt><dd>{{ page.runs_on }}</dd>{% endif %}{% if page.licence %}<dt>Licence</dt><dd>{{ page.licence }}</dd>{% endif %}</dl></aside>
+</div>
+{% assign ts = site.tools | sort: "order" %}{% for t in ts %}{% if t.url == page.url %}{% assign ni = forloop.index | modulo: ts.size %}{% endif %}{% endfor %}{% assign nx = ts[ni] %}
+<a class="next" href="{{ nx.url | relative_url }}"><span class="in"><small>Next</small><b>{{ nx.title }}</b><span>{{ nx.tagline }}</span></span></a>
+</article>

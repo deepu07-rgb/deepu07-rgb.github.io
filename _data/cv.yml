@@ -4,22 +4,26 @@ place: Jodhpur, Rajasthan, India
 summary: >-
   Twenty years in public finance, from salary bills to a ₹300 crore budget covering more than 3,000 staff.
   Alongside it I build software that works offline, in Hindi and English, for the kind of offices I know from the inside.
+hi: "बीस साल सरकारी वित्त में, वेतन बिलों से लेकर 3,000 से ज़्यादा कर्मचारियों के ₹300 करोड़ के बजट तक। साथ ही दफ़्तरों के लिए बिना इंटरनेट चलने वाले सॉफ़्टवेयर, हिंदी और English में।"
 
 experience:
   - years: 2020 to now
     title: Assistant Administrative Officer, Finance and Administration
+    hi: "3,000 से ज़्यादा कर्मचारियों के ₹300 करोड़ के बजट का काम, रोज़ की रिपोर्ट, ऑडिट और खर्च पर नियंत्रण।"
     place: Police Commissioner's Office, Jodhpur
     points:
       - Manage a ₹300 crore budget covering more than 3,000 staff
       - Handle daily reporting, audit compliance and expenditure control
   - years: 2014 to 2020
     title: Senior Assistant
+    hi: "वित्तीय प्रस्ताव, नए थानों के लिए ज़मीन और भवन, और क़रीब 300 नए भर्ती कर्मचारियों की शुरुआत।"
     place: Rajasthan Police Department
     points:
       - Prepared financial proposals and found land and buildings for new police stations
       - Brought about 300 new recruits on board
   - years: 2006 to 2014
     title: Junior Assistant
+    hi: "1,000 से ज़्यादा कर्मचारियों का वेतन और कर कटौती, कार्य आदेश और विक्रेताओं के भुगतान।"
     place: Rajasthan Police Department
     points:
       - Processed salaries for more than 1,000 employees, with tax deductions

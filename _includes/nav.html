@@ -1,6 +1,6 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="in">
 <a class="brand" href="{{ '/' | relative_url }}">{{ site.name }}</a>
-<nav aria-label="Main">{% assign nav = "Tools:/tools/|Skills:/skills/|Library:/library/|Downloads:/downloads/|CV:/cv/" | split: "|" %}{% for n in nav %}{% assign p = n | split: ":" %}<a href="{{ p[1] | relative_url }}"{% if page.url contains p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a>{% endfor %}</nav>
+<nav aria-label="Main">{% assign nav = "Tools:/tools/|Skills:/skills/|Library:/library/|Downloads:/downloads/|CV:/cv/|Contact:/contact/" | split: "|" %}{% for n in nav %}{% assign p = n | split: ":" %}<a href="{{ p[1] | relative_url }}"{% if page.url contains p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a>{% endfor %}</nav>
 <div class="acts"><button type="button" id="openSearch" aria-label="Search the site" title="Search (Ctrl K)">{% include icon.html n="search" %}</button><button type="button" id="themeBtn" aria-label="Switch between day and night" title="Day or night">{% include icon.html n="theme" %}</button><button type="button" id="menuBtn" class="menu" aria-label="Menu" aria-expanded="false">{% include icon.html n="menu" %}</button></div>
 </div></header>

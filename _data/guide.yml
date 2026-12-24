@@ -1,0 +1,44 @@
+# What Mithu, the site's guide, can say beyond the tools, skills, CV, posts and downloads.
+# It learns those by itself from their own files.
+#
+# To teach it something new, copy one block and change it:
+#   ask:  short ways people put the question. An answer is used when all the words of one line are in the question.
+#   en:   the answer in English.   hi: the same answer in Hindi (you can leave it out).
+#   link: a page on this site that helps, with the words for its button (you can leave it out).
+name: Mithu
+name_hi: मिट्ठू
+
+answers:
+  - ask: [who is neeraj, about neeraj, tell me neeraj, what does neeraj do, neeraj work, नीरज कौन, नीरज बारे, नीरज काम, who made this, who made website, यह साइट किसने]
+    en: Neeraj Purohit is a finance and administration professional in Jodhpur, with twenty years in public finance. Neeraj looks after a ₹300 crore budget covering more than 3,000 staff, and builds software that works offline in Hindi and English.
+    hi: नीरज पुरोहित जोधपुर में वित्त और प्रशासन के पेशेवर हैं, सरकारी वित्त में बीस साल के अनुभव के साथ। काम 3,000 से ज़्यादा कर्मचारियों के ₹300 करोड़ के बजट का है, और साथ में हिंदी और English वाले ऑफ़लाइन सॉफ़्टवेयर बनाने का।
+    link: { to: /cv/, label: Open the CV, label_hi: CV खोलें }
+  - ask: [hire, freelance, job offer, open to work, available work, paid work, नौकरी, काम करवाना]
+    en: The site doesn't say anything about paid work or job offers. You can write to Neeraj and ask.
+    hi: साइट पर नौकरी या पैसे लेकर काम करने के बारे में कुछ नहीं लिखा है। आप नीरज को लिखकर पूछ सकते हैं।
+    link: { to: /contact/, label: Write to Neeraj, label_hi: नीरज को लिखें }
+  - ask: [safe data, data safe, privacy, private, cookies, trackers, upload data, data go, डेटा सुरक्षित, निजता]
+    en: This site has no cookies, trackers or adverts, and what you ask me stays in your browser. The office tools are built to keep files on the computer they came from.
+    hi: इस साइट पर कोई कुकी, ट्रैकर या विज्ञापन नहीं है, और आप मुझसे जो पूछते हैं वह आपके ब्राउज़र में ही रहता है। दफ़्तर के टूल फ़ाइलें उसी कंप्यूटर पर रखने के लिए बने हैं जहाँ से वे आईं।
+  - ask: [website free, tools free, everything free, download free, free download, cost, price, सब मुफ्त, कीमत, पैसे लगेंगे]
+    en: Everything offered under Downloads is free to get. Some of it has conditions on how you may use it, so each item shows its licence where there is one.
+    hi: Downloads में जो कुछ है उसे लेना मुफ़्त है। कुछ चीज़ों के इस्तेमाल की शर्तें हैं, इसलिए जहाँ लाइसेंस है वहाँ लिखा हुआ है।
+    link: { to: /downloads/, label: See the downloads, label_hi: डाउनलोड देखें }
+  - ask: [finance desk, budget pace, budget on pace, budget calculator, read amount, amount words, convert amount, number to words, राशि शब्द, बजट गति, फाइनेंस डेस्क]
+    en: The finance desk on the home page does that. It checks whether a budget is on pace for the year, and reads amounts like "2.5 लाख" into figures and words.
+    hi: होम पेज का फ़ाइनेंस डेस्क यह करता है। वह देखता है कि बजट साल की गति से चल रहा है या नहीं, और "2.5 लाख" जैसी राशि को अंकों और शब्दों में बदलता है।
+    link: { to: "/#desk", label: Open the finance desk, label_hi: फ़ाइनेंस डेस्क खोलें }
+  - ask: [save cv, download cv, cv pdf, resume pdf, print cv, सीवी डाउनलोड]
+    en: Open the CV and choose "Save as PDF" at the top. Your browser then saves or prints it.
+    hi: CV खोलिए और ऊपर "Save as PDF" चुनिए। फिर आपका ब्राउज़र उसे सहेज या छाप देगा।
+    link: { to: /cv/, label: Open the CV, label_hi: CV खोलें }
+  - ask: [dark mode, night mode, light mode, change theme, रात मोड]
+    en: The moon at the top of every page switches the city between day and night.
+    hi: हर पेज के ऊपर बना चाँद शहर को दिन से रात और रात से दिन कर देता है।
+  - ask: [how site made, how website built, website made with, what is this website built]
+    en: The site is plain pages built with Jekyll and hosted on GitHub Pages. The city is one drawing, and a window lights up for each finished tool.
+    hi: यह साइट Jekyll से बने सादे पन्नों की है और GitHub Pages पर चलती है। पूरा शहर एक ही चित्र है, और हर तैयार टूल के लिए एक खिड़की जलती है।
+  - ask: [why jodhpur, why blue city, what is this city, यह शहर, नीला शहर]
+    en: The city is Jodhpur, where Neeraj works. Each signed building holds one kind of tool, and every lit window is a finished one.
+    hi: यह शहर जोधपुर है, जहाँ नीरज का काम है। हर नाम वाली इमारत में एक तरह के टूल हैं, और हर जलती खिड़की एक तैयार टूल है।
+    link: { to: /, label: See the city, label_hi: शहर देखें }

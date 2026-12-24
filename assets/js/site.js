@@ -89,6 +89,26 @@
 
   $('printCv')?.addEventListener('click', () => window.print());
 
+  /* share this page */
+  all('[data-share]').forEach(b => b.addEventListener('click', async () => { const url = location.href.split('?')[0], was = b.innerHTML, done = t => { b.textContent = t; setTimeout(() => b.innerHTML = was, 2200) };
+    if (navigator.share && matchMedia('(hover: none)').matches) { try { await navigator.share({ title: document.title, url }) } catch {} return }
+    try { await navigator.clipboard.writeText(url); done('Link copied') } catch { done('Copy it from the address bar') } }));
+
+  /* the letter on the contact page */
+  const letter = $('letter');
+  if (letter) {
+    const about = new URLSearchParams(location.search).get('about'), pick = $('lAbout'), note = $('lNote'); if (about) all('option', pick).forEach(o => { if (o.textContent === about) o.selected = true });
+    const tell = (t, bad) => { note.textContent = t; note.classList.toggle('bad', !!bad) };
+    const posted = () => { letter.classList.add('gone'); document.querySelector('.pbox')?.classList.add('got') };
+    letter.addEventListener('submit', async e => { e.preventDefault(); const f = letter.elements, mode = letter.dataset.mode; if (f._gotcha.value) return;
+      const subject = `${pick.value === 'Something else' ? 'A letter' : pick.value} from ${f.name.value.trim()}`, body = `${f.message.value.trim()}\n\n${f.name.value.trim()}`;
+      if (mode === 'mail') { location.href = `mailto:${letter.dataset.to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`; return tell('Your email app should be open now. The letter goes when you send it there.') }
+      if (mode === 'copy') { const text = (pick.value === 'Something else' ? '' : `About ${pick.value}: `) + body;
+        try { await navigator.clipboard.writeText(text); tell(window.open(letter.dataset.to, '_blank') ? 'Your letter is copied. Paste it into a LinkedIn message to Neeraj.' : 'Your letter is copied. Open my LinkedIn from this page and paste it into a message.') } catch { f.message.select(); tell('I couldn\'t copy it for you. Your message is selected, so copy it and paste it into a LinkedIn message.', true) } return }
+      const go = letter.querySelector('button[type=submit]'); go.disabled = true; tell('Posting your letter');
+      try { const r = await fetch(letter.action, { method: 'POST', body: new FormData(letter), headers: { Accept: 'application/json' } }); if (!r.ok) throw 0; posted(); tell('Your letter is posted. Thank you for writing.'); letter.reset() } catch { tell('The letter didn\'t go through, and your words are still here. Please try again, or reach me on LinkedIn.', true) } go.disabled = false });
+  }
+
   /* financial year */
   const fy = (() => { const t = jodhpur(), y = t.getMonth() >= 3 ? t.getFullYear() : t.getFullYear() - 1, a = Date.UTC(y, 3, 1), b = Date.UTC(y + 1, 3, 1), n = Date.UTC(t.getFullYear(), t.getMonth(), t.getDate());
     const total = (b - a) / 864e5, gone = (n - a) / 864e5 + 1; return { y, total, gone, left: total - gone, part: gone / total, t } })();

@@ -16,5 +16,14 @@ points:
 problem: Checking employee and salary sheets group by group, by hand, takes hours.
 built: A single page that merges the sheets, reconciles the unique employee count and lists the exceptions.
 result: The check becomes a review of exceptions, and the files stay in your browser.
+# The guide's Hindi answers about this tool. Without them it answers with the English text.
+aka: [ifms, आईएफएमएस, "ifms analytics"]
+hi: "IFMS की कर्मचारी शीट जोड़ता है, कर्मचारियों की गिनती मिलाता है और ऑडिट में पूछी जाने वाली बातें दिखाता है।"
+hi_get: "एक फ़ाइल, जो आपके ब्राउज़र में खुलती है।"
+hi_runs: "कोई भी नया ब्राउज़र। Excel पढ़ने वाला हिस्सा लाने के लिए एक बार इंटरनेट चाहिए।"
+hi_points:
+  - "कई Excel फ़ाइलें जोड़िए। दोहराई गई पंक्तियाँ पकड़ी जाती हैं, दो बार नहीं गिनी जातीं"
+  - "वेतन, समूह, पदनाम और सेवा श्रेणी के सारांश"
+  - "ऑडिट सूची, जिसे मिलाई हुई मास्टर सूची के साथ निकाला जा सकता है"
 ---
 Always confirm critical payroll actions in the official IFMS portal before you process a bill.

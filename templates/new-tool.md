@@ -18,4 +18,11 @@ points:
 problem: What was hard before.
 built: What you made.
 result: What changes for the person using it.
+# For the guide. You can leave these out.
+# aka: [another name, दूसरा नाम]
+# hi: एक वाक्य में, यह क्या करता है।
+# hi_get: कैसे मिलेगा
+# hi_points:
+#   - पहली बात
+#   - दूसरी बात
 ---

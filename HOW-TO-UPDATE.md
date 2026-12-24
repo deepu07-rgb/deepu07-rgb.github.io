@@ -49,6 +49,22 @@ To switch on **Stellura for Windows**, paste the MEGA link between the quotes af
 
 Upload the picture to `assets/img`, then add `screenshot: /assets/img/your-picture.png` to that tool's file. Use sample data in the picture, never real staff records.
 
+## The guide, Mithu
+
+The parrot answers visitors in English and Hindi, only from what's on the site. It reads your tools, skills, CV, downloads and posts by itself, so it knows a new tool as soon as you add its file.
+
+- **Hindi answers:** the lines that start with `hi` in a tool's file. Without them it answers with the English text.
+- **Other names for a tool:** the `aka` line, for spellings visitors may use.
+- **Anything else:** add a question and an answer in `_data/guide.yml`. The top of that file shows how.
+
+## The contact page
+
+It always shows your LinkedIn and GitHub. In `_config.yml`, one of these decides what its letter does:
+
+- **`contact_form`:** the address a form service gives you. Letters are then sent from the page, and the service passes them to you.
+- **`email`:** the visitor's own email app opens with the letter written. This email becomes public.
+- **Both empty:** the letter is copied, and your LinkedIn opens so the visitor can paste it.
+
 ## Change your address, email or photo
 
 Open `_config.yml`. Your web address, GitHub username, email, photo and LinkedIn link are all at the top.

@@ -1,0 +1,8 @@
+<button type="button" class="fab" id="askGuide" aria-expanded="false" aria-controls="guide">{% include parrot.html %}<span>Ask {{ site.data.guide.name }}</span></button>
+<section class="guide" id="guide" role="dialog" aria-labelledby="gName" data-src="{{ '/guide.json' | relative_url }}" hidden>
+<div class="ghead">{% include parrot.html %}<div><h2 id="gName" data-hi="{{ site.data.guide.name_hi }}">{{ site.data.guide.name }}</h2><p data-hi="ऑटोमैटिक गाइड, नीरज नहीं">Automated guide, not Neeraj</p></div><button type="button" id="gLang" lang="hi">हिंदी</button><button type="button" id="gClose" aria-label="Close the guide">{% include icon.html n="close" %}</button></div>
+<div class="glog" id="gLog" role="log" aria-live="polite" tabindex="0" aria-label="Conversation"></div>
+<form class="gform" id="gForm"><input id="gText" type="text" maxlength="300" autocomplete="off" aria-label="Your question" data-ph-en="Ask about this site" data-ph-hi="इस साइट के बारे में पूछिए" placeholder="Ask about this site"><button type="submit" aria-label="Ask">{% include icon.html n="go" %}</button></form>
+<p class="gnote" data-hi="सिर्फ़ इस साइट पर लिखी बातों से जवाब। आपके सवाल कहीं नहीं भेजे जाते।">Answers come only from this site. Your questions aren't sent anywhere.</p>
+</section>
+<script src="{{ '/assets/js/guide.js' | relative_url }}" defer></script>

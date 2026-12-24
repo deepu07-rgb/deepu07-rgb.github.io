@@ -18,7 +18,7 @@ layout: default
 {{ content }}
 {% if st == "building" %}<h2>Where it stands</h2><p>This one is still being built and tested. I'll add details and a download here when it's ready for other people to use.</p>{% endif %}
 </div>
-<aside class="facts"><h2>Details</h2><dl><dt>Status</dt><dd>{{ site.data.labels[st] }}</dd>{% if page.availability %}<dt>How to get it</dt><dd>{{ page.availability }}</dd>{% endif %}{% if page.runs_on %}<dt>Runs on</dt><dd>{{ page.runs_on }}</dd>{% endif %}{% if page.licence %}<dt>Licence</dt><dd>{{ page.licence }}</dd>{% endif %}</dl></aside>
+<aside class="facts"><h2>Details</h2><dl><dt>Status</dt><dd>{{ site.data.labels[st] }}</dd>{% if page.availability %}<dt>How to get it</dt><dd>{{ page.availability }}</dd>{% endif %}{% if page.runs_on %}<dt>Runs on</dt><dd>{{ page.runs_on }}</dd>{% endif %}{% if page.licence %}<dt>Licence</dt><dd>{{ page.licence }}</dd>{% endif %}</dl><div class="btns"><a class="btn alt" href="{{ '/contact/' | relative_url }}?about={{ page.title | url_encode }}">Ask Neeraj about it</a><button type="button" class="btn alt" data-share>Share {% include icon.html n="share" %}</button></div></aside>
 </div>
 {% assign ts = site.tools | sort: "order" %}{% for t in ts %}{% if t.url == page.url %}{% assign ni = forloop.index | modulo: ts.size %}{% endif %}{% endfor %}{% assign nx = ts[ni] %}
 <a class="next" href="{{ nx.url | relative_url }}"><span class="in"><small>Next</small><b>{{ nx.title }}</b><span>{{ nx.tagline }}</span></span></a>

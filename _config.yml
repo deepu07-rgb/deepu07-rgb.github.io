@@ -19,6 +19,11 @@ baseurl: ""
 
 # Contact. Leave a line empty ("") and it disappears from the site.
 email: ""
+# With an email here, the contact form opens the visitor's own email app.
+# With a form service's address in contact_form, such as https://formspree.io/f/xxxxxxx,
+# messages are sent from the page itself. With neither, the form copies the
+# message and opens your LinkedIn.
+contact_form: ""
 linkedin: https://www.linkedin.com/in/neeraj-purohit-a6985a114
 photo: ""            # for example /assets/img/neeraj.jpg
 

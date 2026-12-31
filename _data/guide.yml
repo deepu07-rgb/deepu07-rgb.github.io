@@ -26,8 +26,8 @@ answers:
     hi: साइट पर नौकरी या पैसे लेकर काम करने के बारे में कुछ नहीं लिखा है। आप नीरज को लिखकर पूछ सकते हैं।
     link: { to: /contact/, label: Write to Neeraj, label_hi: नीरज को लिखें }
   - ask: [safe data, data safe, privacy, private, cookies, trackers, upload data, data go, डेटा सुरक्षित, निजता]
-    en: This site has no cookies, trackers or adverts, and what you ask me stays in your browser. The office tools are built to keep files on the computer they came from.
-    hi: इस साइट पर कोई कुकी, ट्रैकर या विज्ञापन नहीं है, और आप मुझसे जो पूछते हैं वह आपके ब्राउज़र में ही रहता है। दफ़्तर के टूल फ़ाइलें उसी कंप्यूटर पर रखने के लिए बने हैं जहाँ से वे आईं।
+    en: This site has no cookies, trackers or adverts, and what you ask me stays in your browser.
+    hi: इस साइट पर कोई कुकी, ट्रैकर या विज्ञापन नहीं है, और आप मुझसे जो पूछते हैं वह आपके ब्राउज़र में ही रहता है।
   - ask: [website free, tools free, everything free, download free, free download, cost, price, सब मुफ्त, कीमत, पैसे लगेंगे]
     en: Everything offered under Downloads is free to get. Some of it has conditions on how you may use it, so each item shows its licence where there is one.
     hi: Downloads में जो कुछ है उसे लेना मुफ़्त है। कुछ चीज़ों के इस्तेमाल की शर्तें हैं, इसलिए जहाँ लाइसेंस है वहाँ लिखा हुआ है।

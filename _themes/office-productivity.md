@@ -1,14 +1,18 @@
 ---
 title: Office productivity
-description: "Tools for the monthly work of an office: IFMS payroll checks, printed invoices and audit-ready reports, made by a public finance professional."
-seo_title: "Office productivity tools for payroll and invoices"
+description: "Office tools by Neeraj Purohit. The details are being added one by one."
+seo_title: "Office productivity tools"
 order: 2
 color: red
-art: ifms
-tagline: Payroll checks, invoices and the monthly work that eats an office's day.
-coming:
-  - File tools that convert and shrink documents without the internet
-hi: "वेतन की जाँच, बिल और हर महीने का वह काम जो दफ़्तर का दिन खा जाता है।"
-hi_coming:
-  - "बिना इंटरनेट फ़ाइलें बदलने और छोटी करने वाले टूल"
+art: soon-red
+share_image: /assets/img/social.png
+tagline: Tools for everyday office work.
+# While "filling: true" is here, the building says "Being filled now". Delete that line when its first tool goes in.
+filling: true
+coming: []
+redirect_from:
+  - /tools/ifms-analyzer/
+  - /tools/aifos/
+  - /files/ifms-employee-analytics.html
+hi: "दफ़्तर के रोज़ के काम के टूल।"
 ---

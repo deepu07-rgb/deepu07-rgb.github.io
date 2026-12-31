@@ -1,11 +1,17 @@
 ---
 title: Data analysis
-description: "Tools that turn a messy Excel register into clean tables, charts and answers in Hindi or English, without sending your data anywhere."
-seo_title: "Data analysis tools that work offline"
+description: "Data analysis tools by Neeraj Purohit. The details are being added one by one."
+seo_title: "Data analysis tools"
 order: 1
 color: blue
-art: stellura
-tagline: Turn a messy register into clean tables, charts and answers, without sending it anywhere.
+art: soon-blue
+share_image: /assets/img/social.png
+tagline: Tools for working with data.
+# While "filling: true" is here, the building says "Being filled now". Delete that line when its first tool goes in.
+filling: true
 coming: []
-hi: "बिखरे रजिस्टर को साफ़ टेबल, चार्ट और जवाब में बदलिए, और फ़ाइल कहीं भेजे बिना।"
+redirect_from:
+  - /tools/stellura/
+  - /tools/data-verse/
+hi: "डेटा के साथ काम करने वाले टूल।"
 ---

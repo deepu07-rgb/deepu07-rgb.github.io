@@ -12,6 +12,7 @@ Each building is a **theme**, not a single tool. When you add a tool, a new wind
 2. Name it like `my-tool.md` and paste the text from `templates/new-tool.md`.
 3. Set `theme:` to one of `data-analysis`, `office-productivity`, `games`, `cyber-defence` or `workshop`.
 4. Choose **Commit changes**.
+5. If the building still says "Being filled now", open its file in `_themes` and delete the line `filling: true`.
 
 A tool with no theme, or a misspelt one, appears in the Workshop, so it never gets lost.
 
@@ -26,7 +27,7 @@ If the game runs in a browser, upload its web files to `play/my-game` and add `p
 
 ## Tools you're still building
 
-Open the theme's file in `_themes` and add a line under `coming:` that says what it's for, without its name. It shows as "Being built". Delete the line when the tool itself is ready.
+Open the theme's file in `_themes` and add a line under `coming:` that says what it is. It shows as "Being built", or as the words you put after `coming_label:`. Delete the line when the tool itself is ready.
 
 ## Add a new building
 
@@ -51,8 +52,6 @@ Do the same in the `_reports` folder. The name needs no date, like `budget-revie
 1. For a large file, upload it to MEGA and copy its link. For a small one, upload it to the `files` folder.
 2. In `_downloads`, create a file like `my-tool.md` from `templates/new-download.md`.
 3. Paste the MEGA link, or the file's name, where the template shows. Put the same line in the tool's own file, so its building offers the download too.
-
-To switch on **Stellura for Windows**, paste the MEGA link between the quotes after `mega:` in `_downloads/stellura-windows.md`.
 
 ## Swap a drawing for a real screenshot
 
@@ -81,7 +80,7 @@ The parrot answers visitors in English and Hindi, only from what's on the site. 
 It always shows your LinkedIn and GitHub. In `_config.yml`, one of these decides what its letter does:
 
 - **`contact_form`:** the address a form service gives you. Letters are then sent from the page, and the service passes them to you.
-- **`email`:** the visitor's own email app opens with the letter written. This email becomes public.
+- **`email`:** the visitor's own email app opens with the letter written. This email is public on the Contact page.
 - **Both empty:** the letter is copied, and your LinkedIn opens so the visitor can paste it.
 
 ## Change your address, email or photo

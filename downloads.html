@@ -1,10 +1,10 @@
 ---
 layout: default
 title: Downloads
-seo_title: "Free downloads: games, office tools and source code"
-description: Free games, office tools, guides and source code by Neeraj Purohit, each with its size and licence.
+seo_title: "Free downloads: games for Windows"
+description: "Free Windows games by Neeraj Purohit, each with its size and licence."
 permalink: /downloads/
 ---
-<header class="phead"><div class="in"><h1>Downloads</h1><p class="lead">Free games, tools, guides and source code. The files come from this site, GitHub or MEGA.</p></div></header>
+<header class="phead"><div class="in"><h1>Downloads</h1><p class="lead">Free games for Windows, each in one .exe file. The files come from GitHub.</p></div></header>
 <div class="in"><ul class="dls">{% assign ds = site.downloads | sort: "order" %}{% for d in ds %}{% include dl.html d=d %}{% endfor %}</ul>
-<p class="note">Not sure what a file does? Each tool has its own page under <a href="{{ '/tools/' | relative_url }}">Tools</a>.</p></div>
+<p class="note">Not sure what a file does? Each game has its own page under <a href="{{ '/themes/games/' | relative_url }}">Games</a>.</p></div>

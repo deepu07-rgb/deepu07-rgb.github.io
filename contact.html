@@ -2,14 +2,14 @@
 layout: default
 title: Contact
 seo_title: "Contact Neeraj Purohit"
-description: Write to Neeraj Purohit about a tool, a report or the website, or find Neeraj on LinkedIn and GitHub.
+description: Write to Neeraj Purohit by email, connect on LinkedIn, or find the code on GitHub.
 permalink: /contact/
 body: post
 ---
 {% if site.contact_form != "" %}{% assign mode = "form" %}{% elsif site.email != "" %}{% assign mode = "mail" %}{% else %}{% assign mode = "copy" %}{% endif %}
 <section class="letters"><div class="in lwrap">
 <div class="lsay"><h1>Drop me a letter</h1><p class="lead">Tell me what you're using, what broke, or what your office needs. I read Hindi and English.</p>
-<ul class="ways">{% if site.email != "" %}<li><a href="mailto:{{ site.email }}"><b>Email</b><span>{{ site.email }}</span></a></li>{% endif %}<li><a href="{{ site.linkedin }}"><b>LinkedIn</b><span>For introductions and messages</span></a></li><li><a href="https://github.com/{{ site.github_username }}"><b>GitHub</b><span>For code, and for reporting a bug in a tool</span></a></li></ul>
+<ul class="ways"><li><a href="{{ site.linkedin }}"><b>LinkedIn</b><span>Want to connect? Send me a request on LinkedIn.</span><span class="addr">{{ site.linkedin | remove: "https://www." }}</span></a></li>{% if site.email != "" %}<li><a href="mailto:{{ site.email }}"><b>Email</b><span class="addr">{{ site.email }}</span></a></li>{% endif %}<li><a href="https://github.com/{{ site.github_username }}"><b>GitHub</b><span>For code, and for reporting a bug in a tool</span></a></li></ul>
 <p class="askm">Only want a quick answer? <button type="button" class="lk" data-ask="">Ask {{ site.data.guide.name }}, the site's guide</button></p>
 <svg class="pbox" viewBox="0 0 200 300" aria-hidden="true"><ellipse class="psh" cx="104" cy="284" rx="78" ry="13"/><path class="kl" d="M44 262h112v18q-56 18-112 0z"/><path class="dm" d="M50 78h100v186q-50 16-100 0z"/><path class="dms" d="M112 78h38v186q-18 6-38 7z"/><path class="dm" d="M38 66C44 26 74 14 100 14S156 26 162 66Z"/><path class="dms" d="M112 15C140 18 158 34 162 66H116Z"/><path class="pcap" d="M34 64h132v16q-66 15-132 0z"/><rect class="pslot" x="64" y="100" width="72" height="13" rx="3"/><rect class="pplate" x="66" y="132" width="68" height="62" rx="3"/><path class="pln" d="M76 148h48M76 160h48M76 172h30"/><path class="pcap" d="M44 226q56 16 112 0v8q-56 16-112 0z"/></svg></div>
 <form class="inland" id="letter" data-mode="{{ mode }}"{% if mode == "form" %} action="{{ site.contact_form }}" method="post"{% elsif mode == "mail" %} data-to="{{ site.email }}"{% else %} data-to="{{ site.linkedin }}"{% endif %}>

@@ -1,10 +1,10 @@
 ---
 layout: default
 title: Tools
-seo_title: "Offline tools for offices, data work and games"
-description: Offline tools for offices, data work, cyber defence and games, grouped by what they're for.
+seo_title: "Tools and games"
+description: Free games by Neeraj Purohit, with tools for data analysis, office work and cyber defence being added.
 permalink: /tools/
 ---
-<header class="phead"><div class="in"><h1>Tools</h1><p class="lead">Everything I've built so far, grouped by what it's for. The files are together on the <a href="{{ '/downloads/' | relative_url }}">downloads page</a>.</p></div></header>
+<header class="phead"><div class="in"><h1>Tools</h1><p class="lead">What I build, grouped by what it's for. The files are together on the <a href="{{ '/downloads/' | relative_url }}">downloads page</a>.</p></div></header>
 {% assign hs = site.themes | sort: "order" %}{% for h in hs %}<section class="in tgroup"><h2><a href="{{ h.url | relative_url }}">{{ h.title }}</a></h2><p class="lead">{{ h.tagline }}</p>{% include members.html t=h %}
-<ul class="tlist">{% for t in members %}<li><a href="{{ t.url | relative_url }}"><span class="st st-{{ t.status }}">{{ site.data.labels[t.status] }}</span><b>{{ t.title }}</b><span>{{ t.tagline }}</span>{% if t.availability %}<small>{{ t.availability }}</small>{% endif %}</a></li>{% endfor %}{% for c in h.coming %}<li class="soon"><div><span class="st st-building">Being built</span><b>{{ c }}</b></div></li>{% endfor %}</ul></section>{% endfor %}
+<ul class="tlist">{% for t in members %}<li><a href="{{ t.url | relative_url }}"><span class="st st-{{ t.status }}">{{ site.data.labels[t.status] }}</span><b>{{ t.title }}</b><span>{{ t.tagline }}</span>{% if t.availability %}<small>{{ t.availability }}</small>{% endif %}</a></li>{% endfor %}{% for c in h.coming %}<li class="soon"><div><span class="st st-building">{{ h.coming_label | default: "Being built" }}</span><b>{{ c }}</b></div></li>{% endfor %}{% if h.filling and members.size == 0 %}<li class="soon"><div><span class="st st-building">Being filled now</span><b>Details are on their way</b></div></li>{% endif %}</ul></section>{% endfor %}

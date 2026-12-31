@@ -4,7 +4,7 @@ body: home
 ---
 <section class="hero" id="hero">
 <div class="in say"><h1>20 years of public finance, now built into software</h1>
-<p>I look after a ₹300 crore budget in Jodhpur and build tools that work offline, in Hindi and English. Every lit window in this city is one of them.</p>
+<p>I look after a ₹300 crore budget in Jodhpur and build tools that work offline, in Hindi and English. Every lit window in this city is something I've finished.</p>
 <div class="btns"><a class="btn" href="{{ '/tools/' | relative_url }}">See the tools {% include icon.html n="go" %}</a><a class="btn alt" href="{{ '/cv/' | relative_url }}">My CV</a></div></div>
 <div class="pan" id="pan" tabindex="-1">{% include city.html %}</div>
 </section>
@@ -12,7 +12,7 @@ body: home
 {% assign hs = site.themes | sort: "order" %}
 <dialog class="drawer" id="inside" aria-labelledby="inTitle"><div class="dhead"><div><h2 id="inTitle"></h2><p id="inNote"></p></div><button type="button" data-close aria-label="Close">{% include icon.html n="close" %}</button></div><div id="inBody"></div></dialog>
 {% for h in hs %}{% assign hk = h.url | split: "/" | last %}<template id="in-{{ hk }}">{% include inside.html t=h %}</template>{% endfor %}
-<section class="in work"><h2>What the buildings hold</h2><p class="lead">New tools move into these buildings as they're finished. The game pictures are screenshots. The others are drawings with sample data.</p>
+<section class="in work"><h2>What the buildings hold</h2><p class="lead">New tools move into these buildings as they're finished. The game pictures are screenshots. The others are drawings.</p>
 <div class="shows">{% for h in hs %}{% assign hk = h.url | split: "/" | last %}<article class="show"><a class="art" href="{{ h.url | relative_url }}" data-theme="{{ hk }}" tabindex="-1" aria-hidden="true">{% capture a %}art/{{ h.art }}.html{% endcapture %}{% include {{ a }} %}</a><div><h3><a href="{{ h.url | relative_url }}" data-theme="{{ hk }}">{{ h.title }}</a></h3><p>{{ h.tagline }}</p><small>{% include count.html t=h %}</small></div></article>{% endfor %}</div></section>
 <section class="desk" id="desk"><div class="in">
 <h2>The finance desk</h2><p class="lead">Three small instruments that work with your own figures. They run in your browser and send nothing anywhere.</p>

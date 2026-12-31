@@ -8,7 +8,7 @@
     - { name: Financial reporting, hi: "एक बड़े सरकारी दफ़्तर की रोज़ की रिपोर्ट।", use: "Daily reports from a large public office." }
 - name: Data
   items:
-    - { name: Data analysis, hi: "यहाँ के दो टूल सिर्फ़ यही काम करते हैं।", use: "Two of the tools here do nothing else." }
+    - { name: Data analysis, hi: "दफ़्तर के रजिस्टरों से साफ़ टेबल और चार्ट।", use: "Turning office registers into clean tables and charts." }
     - { name: Excel, hi: "बीस साल दफ़्तर के रजिस्टरों के साथ, साफ़ भी और बिखरे भी।", use: "Twenty years of office registers, clean and otherwise." }
     - { name: Dashboards, hi: "सादे शब्दों में माँगकर बनाए गए डैशबोर्ड।", use: "Built by asking for them in plain words." }
     - { name: BigQuery, hi: "बिना इंटरनेट चलने वाले टूल से सीधा जुड़ाव।", use: "A live link from a tool that otherwise runs offline." }

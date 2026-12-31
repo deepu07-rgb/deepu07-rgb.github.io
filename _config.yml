@@ -18,7 +18,7 @@ url: https://neerajpurohit.in
 baseurl: ""
 
 # Contact. Leave a line empty ("") and it disappears from the site.
-email: ""
+email: "purohitneeraj87@gmail.com"     # shown on the Contact page and given by the guide
 # With an email here, the contact form opens the visitor's own email app.
 # With a form service's address in contact_form, such as https://formspree.io/f/xxxxxxx,
 # messages are sent from the page itself. With neither, the form copies the

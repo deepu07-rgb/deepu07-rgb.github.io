@@ -1,1 +1,1 @@
-{%- include members.html t=include.t -%}{%- if members.size > 0 -%}{{ members.size }} inside{% if soon > 0 %}, more being built{% endif %}{%- else -%}Being built now{%- endif -%}
+{%- include members.html t=include.t -%}{%- if members.size > 0 -%}{{ members.size }} inside{% if soon > 0 %}, more being built{% endif %}{%- elsif include.t.filling -%}Being filled now{%- else -%}Work in progress{%- endif -%}

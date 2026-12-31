@@ -1,5 +1,7 @@
 ---
 title: IFMS analyzer
+description: "Join IFMS employee sheets in your browser, find repeated rows, reconcile the staff count and list what an auditor would ask about. Free download."
+seo_title: "IFMS analyzer: Reconcile employee and payroll sheets"
 order: 3
 theme: office-productivity
 status: ready

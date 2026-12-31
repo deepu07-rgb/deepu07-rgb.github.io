@@ -1,5 +1,6 @@
 ---
 title: Neel Gali
+description: "Play Neel Gali free in your browser: a 3D action game set in the blue lanes of an old Rajasthani city, under a hilltop fort."
 order: 8
 theme: games
 status: lab

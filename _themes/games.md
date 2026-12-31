@@ -1,5 +1,7 @@
 ---
 title: Games
+description: "Neel Gali, a 3D game set in the blue lanes of an old Rajasthani city that you can play in your browser, and free parts for making your own games."
+seo_title: "Browser games and free game parts"
 order: 3
 color: yellow
 art: gali

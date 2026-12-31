@@ -1,5 +1,7 @@
 ---
 title: Data analysis
+description: "Tools that turn a messy Excel register into clean tables, charts and answers in Hindi or English, without sending your data anywhere."
+seo_title: "Data analysis tools that work offline"
 order: 1
 color: blue
 art: stellura

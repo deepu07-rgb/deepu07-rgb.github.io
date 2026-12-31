@@ -49,6 +49,16 @@ To switch on **Stellura for Windows**, paste the MEGA link between the quotes af
 
 Upload the picture to `assets/img`, then add `screenshot: /assets/img/your-picture.png` to that tool's file. Use sample data in the picture, never real staff records.
 
+## What Google and shared links show
+
+Each page works out its own title, description and picture. To choose them yourself, add any of these near the top of a page's file:
+
+- `seo_title: "Up to about 60 letters"`
+- `description: "One or two sentences, up to about 155 letters."`
+- `share_image: /assets/img/your-picture.png` (1200 by 630 works best)
+
+The list of pages for Google (`sitemap.xml`) updates by itself.
+
 ## The guide, Mithu
 
 The parrot answers visitors in English and Hindi, only from what's on the site. It reads your tools, skills, CV, downloads and posts by itself, so it knows a new tool as soon as you add its file.

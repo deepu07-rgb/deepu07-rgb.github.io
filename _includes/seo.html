@@ -1,0 +1,54 @@
+{%- comment -%} What search engines and shared links see. A page can set seo_title, description and share_image in its own file; everything else is worked out here. {%- endcomment -%}
+{%- assign me = site.url | append: "/#neeraj" -%}{%- assign here = page.url | replace: "/index.html", "/" | absolute_url -%}
+{%- assign sec = page.collection -%}
+{%- if page.url == "/" -%}{%- assign tt = site.name | append: " | Public finance and offline software, Jodhpur" -%}
+{%- elsif page.seo_title -%}{%- assign tt = page.seo_title -%}{%- unless tt contains site.name -%}{%- assign tt = tt | append: " | " | append: site.name -%}{%- endunless -%}
+{%- elsif sec == "tools" and page.kind -%}{%- assign tt = page.title | append: ": " | append: page.kind | append: " | " | append: site.name -%}
+{%- else -%}{%- assign tt = page.title | append: " | " | append: site.name -%}{%- endif -%}
+{%- assign dd = page.description | default: page.excerpt | default: site.description -%}
+{%- if page.description -%}{%- elsif sec == "tools" -%}{%- assign dd = page.tagline | append: " " | append: page.availability -%}{%- elsif sec == "themes" -%}{%- assign dd = page.tagline -%}{%- endif -%}
+{%- assign dd = dd | strip_html | normalize_whitespace | truncate: 200 -%}
+{%- assign slug = page.url | split: "/" | last -%}
+{%- assign im = "/assets/img/social.png" -%}{%- if page.share_image -%}{%- assign im = page.share_image -%}{%- elsif page.screenshot -%}{%- assign im = page.screenshot -%}{%- elsif page.art and sec -%}{%- assign im = "/assets/img/share/" | append: slug | append: ".png" -%}{%- endif -%}{%- assign im = im | absolute_url -%}
+{%- assign isart = false -%}{%- if sec == "posts" or sec == "reports" -%}{%- assign isart = true -%}{%- endif -%}
+<title>{{ tt | escape }}</title>
+<meta name="description" content="{{ dd | escape }}">
+<link rel="canonical" href="{{ here }}">
+{% if page.sitemap == false or page.draft %}<meta name="robots" content="noindex">
+{% else %}<meta name="robots" content="index,follow,max-image-preview:large">
+{% endif %}<meta name="author" content="{{ site.name }}">
+<meta property="og:type" content="{% if isart %}article{% elsif page.url == '/' %}website{% elsif page.url == '/cv/' %}profile{% else %}website{% endif %}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="{{ tt | escape }}">
+<meta property="og:description" content="{{ dd | escape }}">
+<meta property="og:url" content="{{ here }}">
+<meta property="og:image" content="{{ im }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{% if page.art and sec %}{{ page.title | escape }}, a drawing with sample data{% else %}A drawing of Jodhpur, the blue city, with its fort{% endif %}">
+{% if isart %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+{% endif %}<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffb871">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":{{ site.url | append: "/#site" | jsonify }},"url":{{ site.url | append: "/" | jsonify }},"name":{{ site.name | jsonify }},"description":{{ site.description | strip | jsonify }},"inLanguage":"en-IN","publisher":{"@id":{{ me | jsonify }}}},
+{"@type":"Person","@id":{{ me | jsonify }},"name":{{ site.name | jsonify }},"url":{{ site.url | append: "/" | jsonify }},"jobTitle":{{ site.data.cv.headline | jsonify }},"description":{{ site.data.cv.summary | strip | jsonify }},"address":{"@type":"PostalAddress","addressLocality":"Jodhpur","addressRegion":"Rajasthan","addressCountry":"IN"},"knowsLanguage":["hi","en"],"knowsAbout":[{% for g in site.data.skills %}{% for k in g.items %}{{ k.name | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}{% unless forloop.last %},{% endunless %}{% endfor %}],"sameAs":[{{ site.linkedin | jsonify }},{{ "https://github.com/" | append: site.github_username | jsonify }}]}
+{%- if page.url == "/cv/" -%},
+{"@type":"ProfilePage","url":{{ here | jsonify }},"name":{{ tt | jsonify }},"mainEntity":{"@id":{{ me | jsonify }}}}
+{%- elsif isart -%},
+{"@type":"{% if sec == 'posts' %}BlogPosting{% else %}Report{% endif %}","headline":{{ page.title | jsonify }},"description":{{ dd | jsonify }},"url":{{ here | jsonify }},"image":{{ im | jsonify }},"datePublished":{{ page.date | date_to_xmlschema | jsonify }},"dateModified":{{ page.updated | default: page.date | date_to_xmlschema | jsonify }},"inLanguage":{{ page.lang | default: "en-IN" | jsonify }},"author":{"@id":{{ me | jsonify }}},"publisher":{"@id":{{ me | jsonify }}}}
+{%- elsif sec == "tools" -%},
+{%- assign cat = "BusinessApplication" -%}{%- case page.theme -%}{%- when "games" -%}{%- assign cat = "GameApplication" -%}{%- when "cyber-defence" -%}{%- assign cat = "SecurityApplication" -%}{%- when "workshop" -%}{%- assign cat = "UtilitiesApplication" -%}{%- endcase %}
+{"@type":{% if page.schema == "code" %}"SoftwareSourceCode"{% elsif page.theme == "games" %}["VideoGame","{% if page.play %}WebApplication{% else %}SoftwareApplication{% endif %}"]{% else %}"SoftwareApplication"{% endif %},"name":{{ page.title | jsonify }},"description":{{ page.tagline | jsonify }},"url":{{ here | jsonify }},"image":{{ im | jsonify }}
+{%- if page.schema != "code" -%},"applicationCategory":"{{ cat }}"{% if page.play %},"browserRequirements":"Needs JavaScript and WebGL","operatingSystem":"Any"{% elsif page.runs_on %},"operatingSystem":{{ page.runs_on | jsonify }}{% endif %}{%- endif -%}
+{%- if page.points -%},"{% if page.schema == 'code' %}keywords{% else %}featureList{% endif %}":{{ page.points | jsonify }}{%- endif -%}
+{%- if page.repo and page.schema == "code" -%},"codeRepository":{{ "https://github.com/" | append: site.github_username | append: "/" | append: page.repo | jsonify }}{%- endif -%}
+{%- if page.play or page.file or page.mega and page.mega != "" -%},"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}{%- endif -%},"author":{"@id":{{ me | jsonify }}}}
+{%- endif -%}
+{%- if page.url != "/" and page.permalink != "/404.html" -%}
+{%- assign up = nil -%}{%- assign upu = nil -%}{%- if sec == "tools" -%}{%- assign up = "Tools" -%}{%- assign upu = "/tools/" -%}{%- elsif isart -%}{%- assign up = "Library" -%}{%- assign upu = "/library/" -%}{%- endif -%},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":{{ site.url | append: "/" | jsonify }}},{% if up %}{"@type":"ListItem","position":2,"name":"{{ up }}","item":{{ upu | absolute_url | jsonify }}},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }}}{% else %}{"@type":"ListItem","position":2,"name":{{ page.title | jsonify }}}{% endif %}]}
+{%- endif -%}
+]}
+</script>

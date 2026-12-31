@@ -1,5 +1,6 @@
 ---
 title: Cyber defence
+seo_title: "Cyber defence tools for important files"
 order: 5
 color: fort            # this one lives in the fort on the hill
 art: walls

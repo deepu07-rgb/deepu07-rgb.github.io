@@ -1,5 +1,6 @@
 ---
 title: Workshop
+seo_title: "Workshop: New tools being built"
 order: 4
 color: teal
 art: bench

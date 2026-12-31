@@ -1,5 +1,7 @@
 ---
 title: Browser game toolkit
+schema: code
+seo_title: "Browser game toolkit: Free 3D models and game engines"
 order: 9
 theme: games
 status: lab

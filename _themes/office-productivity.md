@@ -1,5 +1,7 @@
 ---
 title: Office productivity
+description: "Tools for the monthly work of an office: IFMS payroll checks, printed invoices and audit-ready reports, made by a public finance professional."
+seo_title: "Office productivity tools for payroll and invoices"
 order: 2
 color: red
 art: ifms

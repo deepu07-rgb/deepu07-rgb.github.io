@@ -1,11 +1,15 @@
+@font-face{font-family:Hind;font-weight:600;font-display:swap;src:url(../fonts/hind-rupee-600.woff2)format("woff2");unicode-range:U+20B9}
+@font-face{font-family:Hind;font-weight:400;font-display:swap;src:url(../fonts/hind-rupee-400.woff2)format("woff2");unicode-range:U+20B9}
+@font-face{font-family:Khand;font-weight:600;font-display:swap;src:url(../fonts/khand-rupee-600.woff2)format("woff2");unicode-range:U+20B9}
+@font-face{font-family:Khand;font-weight:500;font-display:swap;src:url(../fonts/khand-rupee-500.woff2)format("woff2");unicode-range:U+20B9}
 @font-face{font-family:Khand;font-weight:500;font-display:swap;src:url(../fonts/khand-latin-500-normal.woff2)format("woff2");unicode-range:U+0000-024F,U+2000-200B,U+2010-20B8,U+2212}
 @font-face{font-family:Khand;font-weight:600;font-display:swap;src:url(../fonts/khand-latin-600-normal.woff2)format("woff2");unicode-range:U+0000-024F,U+2000-200B,U+2010-20B8,U+2212}
-@font-face{font-family:Khand;font-weight:500;font-display:swap;src:url(../fonts/khand-devanagari-500-normal.woff2)format("woff2");unicode-range:U+0900-097F,U+200C-200D,U+20B9}
-@font-face{font-family:Khand;font-weight:600;font-display:swap;src:url(../fonts/khand-devanagari-600-normal.woff2)format("woff2");unicode-range:U+0900-097F,U+200C-200D,U+20B9}
+@font-face{font-family:Khand;font-weight:500;font-display:swap;src:url(../fonts/khand-devanagari-500-normal.woff2)format("woff2");unicode-range:U+0900-097F,U+200C-200D}
+@font-face{font-family:Khand;font-weight:600;font-display:swap;src:url(../fonts/khand-devanagari-600-normal.woff2)format("woff2");unicode-range:U+0900-097F,U+200C-200D}
 @font-face{font-family:Hind;font-weight:400;font-display:swap;src:url(../fonts/hind-latin-400-normal.woff2)format("woff2");unicode-range:U+0000-024F,U+2000-200B,U+2010-20B8,U+2212}
 @font-face{font-family:Hind;font-weight:600;font-display:swap;src:url(../fonts/hind-latin-600-normal.woff2)format("woff2");unicode-range:U+0000-024F,U+2000-200B,U+2010-20B8,U+2212}
-@font-face{font-family:Hind;font-weight:400;font-display:swap;src:url(../fonts/hind-devanagari-400-normal.woff2)format("woff2");unicode-range:U+0900-097F,U+200C-200D,U+20B9}
-@font-face{font-family:Hind;font-weight:600;font-display:swap;src:url(../fonts/hind-devanagari-600-normal.woff2)format("woff2");unicode-range:U+0900-097F,U+200C-200D,U+20B9}
+@font-face{font-family:Hind;font-weight:400;font-display:swap;src:url(../fonts/hind-devanagari-400-normal.woff2)format("woff2");unicode-range:U+0900-097F,U+200C-200D}
+@font-face{font-family:Hind;font-weight:600;font-display:swap;src:url(../fonts/hind-devanagari-600-normal.woff2)format("woff2");unicode-range:U+0900-097F,U+200C-200D}
 /* Day: a warm evening over the blue city. Night: the same city with its windows lit. */
 :root{color-scheme:light;--bg:#fff;--ink:#171c4f;--soft:#4b5080;--line:#d9dcef;--blue:#2a3bb0;--on:#fff;--red:#c9222f;--sand:#ffe6c4;--panel:#f1f3ff;--sky1:#ffb871;--sky2:#ffe3b8;
 --al:#6f9cf0;--ar:#3f69c9;--at:#b4ceff;--bl:#8fb4f7;--br:#5a83da;--bt:#d2e2ff;--cl:#f2f5ff;--cr:#c3d0f3;--ct:#fff;--dl:#4f7fe2;--dr:#2f55b4;--dt:#94b7fa;--kl:#30344f;--kr:#1f2238;--kt:#4a4f70;

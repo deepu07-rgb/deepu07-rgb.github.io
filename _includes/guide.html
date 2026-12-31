@@ -1,4 +1,4 @@
-<button type="button" class="fab" id="askGuide" aria-expanded="false" aria-controls="guide">{% include parrot.html %}<span>Ask {{ site.data.guide.name }}</span></button>
+<button type="button" class="fab" id="askGuide" aria-label="Ask {{ site.data.guide.name }}" aria-expanded="false" aria-controls="guide">{% include parrot.html %}<span>Ask {{ site.data.guide.name }}</span></button>
 <section class="guide" id="guide" role="dialog" aria-labelledby="gName" data-src="{{ '/guide.json' | relative_url }}?v={{ site.time | date: '%s' }}" hidden>
 <div class="ghead">{% include parrot.html %}<div><h2 id="gName" data-hi="{{ site.data.guide.name_hi }}">{{ site.data.guide.name }}</h2><p data-hi="ऑटोमैटिक गाइड, नीरज नहीं">Automated guide, not Neeraj</p></div><button type="button" id="gLang" lang="hi">हिंदी</button><button type="button" id="gClose" aria-label="Close the guide">{% include icon.html n="close" %}</button></div>
 <div class="glog" id="gLog" role="log" aria-live="polite" tabindex="0" aria-label="Conversation"></div>

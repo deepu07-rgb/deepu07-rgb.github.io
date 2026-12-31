@@ -13,6 +13,10 @@ answers:
     en: The games have no paid Windows certificate, so Windows may show a blue "Windows protected your PC" box. If you downloaded the game from this site or Neeraj's GitHub, click "More info", then "Run anyway". Leave your antivirus on.
     hi: इन गेम के पास Windows का सशुल्क सर्टिफ़िकेट नहीं है, इसलिए नीला "Windows protected your PC" बॉक्स आ सकता है। अगर आपने गेम इसी साइट या नीरज के GitHub से लिया है, तो "More info" और फिर "Run anyway" दबाइए। एंटीवायरस चालू रखिए।
     link: { to: /themes/games/, label: See the games, label_hi: गेम देखें }
+  - ask: [quantum, quantum encryption, post quantum, क्वांटम]
+    en: "Durg's rule updates carry a post-quantum signature, ML-DSA-65, beside Ed25519. Its safes use AES-256-GCM."
+    hi: "Durg के नियमों के अपडेट पर Ed25519 के साथ ML-DSA-65 नाम का पोस्ट-क्वांटम हस्ताक्षर होता है। इसकी तिजोरियाँ AES-256-GCM इस्तेमाल करती हैं।"
+    link: { to: /tools/durg/, label: About Durg, label_hi: Durg का पेज }
   - ask: [play online, game online, play browser, games browser, browser game, ऑनलाइन गेम, ब्राउज़र गेम]
     en: Four games play in your browser. They are Himachal Rider, Kayal Rush, Rajasthani Mayhem and Rishikesh Rafting Fun. A computer with Chrome or Edge works best.
     hi: "चार गेम ब्राउज़र में चलते हैं: Himachal Rider, Kayal Rush, Rajasthani Mayhem और Rishikesh Rafting Fun। Chrome या Edge वाला कंप्यूटर सबसे अच्छा है।"

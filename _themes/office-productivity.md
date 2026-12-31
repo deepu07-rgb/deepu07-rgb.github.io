@@ -5,7 +5,6 @@ seo_title: "Office productivity tools"
 order: 2
 color: red
 art: soon-red
-share_image: /assets/img/social.png
 tagline: Tools for everyday office work.
 # While "filling: true" is here, the building says "Being filled now". Delete that line when its first tool goes in.
 filling: true

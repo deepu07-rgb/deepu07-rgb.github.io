@@ -6,7 +6,7 @@
 {%- assign hw = w | divided_by: 2 -%}
 {%- assign xl = x | minus: w -%}{%- assign xr = x | plus: w -%}{%- assign yb = y | plus: hw -%}
 {%- assign yt = y | minus: h -%}{%- assign ybt = yb | minus: h -%}{%- assign yk = yt | minus: hw -%}
-{%- if t -%}{%- include members.html t=t -%}{%- assign lit = members.size -%}{%- assign half = lit | plus: soon -%}
+{%- if t -%}{%- include members.html t=t -%}{%- assign lit = done -%}{%- assign half = lit | plus: soon -%}
 <a class="lm lm-theme" href="{{ t.url | relative_url }}" data-theme="{{ key }}" data-name="{{ t.title | escape }}" data-note="{{ t.tagline | escape }}" data-status="{% include count.html t=t %}" data-go="Look inside" aria-label="{{ t.title | escape }}. {% include count.html t=t %}. {{ t.tagline | escape }}">{%- endif %}
 <polygon class="{{ c }}l" points="{{ xl }} {{ y }} {{ x }} {{ yb }} {{ x }} {{ ybt }} {{ xl }} {{ yt }}"/><polygon class="{{ c }}r" points="{{ x }} {{ yb }} {{ xr }} {{ y }} {{ xr }} {{ yt }} {{ x }} {{ ybt }}"/>
 {%- if t -%}{%- assign spots = "L1,1|R1,0|L0,1|R0,0|R1,1|L1,0|R0,1|L0,0|L2,1|R2,0|R2,1|L2,0|L3,1|R3,0|R3,1|L3,0" | split: "|" -%}

@@ -26,6 +26,6 @@
   items:
     - { name: Offline by design, hi: "दफ़्तर के टूल फ़ाइलें उसी कंप्यूटर पर रखते हैं जहाँ से वे आईं।", use: "The office tools keep files on the computer they came from." }
     - { name: Data privacy, hi: "इस साइट पर भी कोई कुकी या ट्रैकर नहीं।", use: "No cookies or trackers on this site either." }
-    - { name: Application security, hi: "अभी बन रहे एक टूल का विषय।", use: "The subject of a tool I am building now." }
+    - { name: Application security, hi: "Durg का विषय, जो अभी बन रहा है।", use: "The subject of Durg, which I am building now." }
     - { name: Encrypted backups, hi: "पूरा काम पासफ़्रेज़ से बंद बैकअप में।", use: "Whole workspaces, locked with a passphrase." }
     - { name: Cyber defence, hi: "शहर की सबसे नई इमारत, जो अभी बन रही है।", use: "The newest building in the city, still going up." }

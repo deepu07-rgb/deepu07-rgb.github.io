@@ -11,18 +11,19 @@ screenshot: /assets/img/games/rishikesh-rafting-fun/1.jpg
 screenshot_alt: "A red raft racing rivals towards power-up boxes in white water"
 share_image: /assets/img/share/rishikesh-rafting-fun.jpg
 play: /play/rishikesh-rafting-fun/
-exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Rishikesh-Rafting-Fun.zip
+exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Rishikesh-Rafting-Fun-Setup-v1.0.exe
 size: 109 MB
 version: "1.0.0"
 unsigned: true
 app: Rishikesh-Rafting-Fun-Setup-v1.0.exe
-sha256: 850b889a4364d0cce042cfb1f05f43830674efb4cfd9dec1b52cb84f4951cb11
+sha256: ebf0a3508837ca4753ba6ac934c1636379e9a6408bd9cde6625f2170d3d2a926
 uninstall: "Rishikesh Rafting Fun"
 release: https://github.com/deepu07-rgb/games
 availability: Play in your browser, or download it for Windows
 runs_on: Windows 10 or 11, or a browser such as Chrome or Edge
 licence: Freeware for personal use. Commercial use is strictly prohibited.
 freeware: true
+all_in_one: true
 share_copies: true
 needs: "Windows 10 or 11, 64-bit. A graphics card or built-in graphics with up-to-date drivers. About 314 MB of free disk space. No internet needed after download."
 tip: "This is only a game, and no guide to real river rafting."
@@ -51,9 +52,8 @@ controls:
   - { key: "Space", does: "Use power-up, or throw the rope in River Rescue" }
   - { key: "F11", does: "Full screen (Windows version)" }
 install:
-  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Rishikesh-Rafting-Fun.zip</b>."
-  - "Open your Downloads folder, right-click the file, choose <b>Extract All</b>, then click <b>Extract</b>."
-  - "In the folder that opens, double-click <b>Rishikesh-Rafting-Fun-Setup-v1.0.exe</b>."
+  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Rishikesh-Rafting-Fun-Setup-v1.0.exe</b>."
+  - "Open your Downloads folder and double-click <b>Rishikesh-Rafting-Fun-Setup-v1.0.exe</b>."
   - "If Windows shows a blue \"Windows protected your PC\" message, follow the note below."
   - "Click <b>Next</b>. Read the licence, tick <b>I accept the terms of the License Agreement</b>, and click <b>Next</b>."
   - "On the next two screens you can leave everything as it is. Click <b>Next</b>, then <b>Install</b>."

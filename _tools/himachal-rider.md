@@ -8,21 +8,22 @@ status: lab
 kind: 3D racing game
 tagline: "Race scooters, motorcycles and cycles through the mountains of Himachal."
 screenshot: /assets/img/games/himachal-rider/1.jpg
-screenshot_alt: "Scooters racing past the red-roofed houses on the Shimla to Kufri road"
+screenshot_alt: "Scooters overtaking a painted truck loaded with sacks on a hill road"
 share_image: /assets/img/share/himachal-rider.jpg
 play: /play/himachal-rider/
-exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Himachal-Rider-Racing-Adventure.zip
+exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Himachal-Rider-Setup-v1.2.exe
 size: 117 MB
 version: "1.2.0"
 unsigned: true
 app: Himachal-Rider-Setup-v1.2.exe
-sha256: 360628ba3c0073512348183428b4e6b4c2109dcb4a07b3caaefc71505aed2adb
+sha256: 99c23d8ff3e6970c577dee019d5368b8b789054420d65d52f9f81472650f642a
 uninstall: "Himachal Rider"
 release: https://github.com/deepu07-rgb/games
 availability: Play in your browser, or download it for Windows
 runs_on: Windows 10 or 11, or a browser such as Chrome or Edge
 licence: Freeware for personal use. Commercial use is strictly prohibited.
 freeware: true
+all_in_one: true
 share_copies: true
 needs: "Windows 10 or 11, 64-bit. A graphics card or built-in graphics with up-to-date drivers. About 322 MB of free disk space. No internet needed after download."
 points:
@@ -38,9 +39,11 @@ how:
   - "In races a crash only costs time. In solo jobs you have 3 hearts."
 shot_height: 720
 shots:
-  - { src: /assets/img/games/himachal-rider/2.jpg, alt: "A crash beside a roadside shop as rivals ride on and signs warn riders to use the horn" }
-  - { src: /assets/img/games/himachal-rider/3.jpg, alt: "Rounding a mountain bend towards three power-up boxes" }
-  - { src: /assets/img/games/himachal-rider/4.jpg, alt: "The championship screen with its five places to race" }
+  - { src: /assets/img/games/himachal-rider/2.jpg, alt: "Scooters racing past the red-roofed houses on the Shimla to Kufri road" }
+  - { src: /assets/img/games/himachal-rider/3.jpg, alt: "Jumping past the roadside wall high above the valley" }
+  - { src: /assets/img/games/himachal-rider/4.jpg, alt: "A crash beside a roadside shop as rivals ride on and signs warn riders to use the horn" }
+  - { src: /assets/img/games/himachal-rider/5.jpg, alt: "Rounding a mountain bend towards three power-up boxes" }
+  - { src: /assets/img/games/himachal-rider/6.jpg, alt: "The championship screen with its five places to race" }
 controls:
   - { key: "→ or D", does: "Ride faster" }
   - { key: "← or A", does: "Brake" }
@@ -52,9 +55,8 @@ controls:
   - { key: "P", does: "Pause" }
   - { key: "F11", does: "Full screen (Windows version)" }
 install:
-  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Himachal-Rider-Racing-Adventure.zip</b>."
-  - "Open your Downloads folder, right-click the file, choose <b>Extract All</b>, then click <b>Extract</b>."
-  - "In the folder that opens, double-click <b>Himachal-Rider-Setup-v1.2.exe</b>."
+  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Himachal-Rider-Setup-v1.2.exe</b>."
+  - "Open your Downloads folder and double-click <b>Himachal-Rider-Setup-v1.2.exe</b>."
   - "If Windows shows a blue \"Windows protected your PC\" message, follow the note below."
   - "Click <b>Next</b>. Read the licence, tick <b>I accept the terms of the License Agreement</b>, and click <b>Next</b>."
   - "On the next two screens you can leave everything as it is. Click <b>Next</b>, then <b>Install</b>."

@@ -8,21 +8,22 @@ status: lab
 kind: 3D boat racing game
 tagline: "Snake-boat racing on Kerala's backwaters, for one or two players."
 screenshot: /assets/img/games/kayal-rush/1.jpg
-screenshot_alt: "A red snake boat racing down a palm-lined canal"
+screenshot_alt: "A snake boat racing under bunting as villagers cheer from the banks"
 share_image: /assets/img/share/kayal-rush.jpg
 play: /play/kayal-rush/
-exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Kayal-Rush.zip
+exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Kayal-Rush-Setup.exe
 size: 115 MB
 version: "2.0.0"
 unsigned: true
 app: Kayal-Rush-Setup.exe
-sha256: 0416c1cd6f5fb7930d6262796ccce5897ad3bb0b9605aeb6631932f4cbd0daf4
+sha256: b864656ac588cfe447403e5da1800eb177467e8852d02626bd56de6ef2d5c842
 uninstall: "Kayal Rush"
 release: https://github.com/deepu07-rgb/games
 availability: Play in your browser, or download it for Windows
 runs_on: Windows 10 or 11, or a browser such as Chrome or Edge
 licence: Freeware for personal use. Commercial use is strictly prohibited.
 freeware: true
+all_in_one: true
 share_copies: true
 needs: "Windows 10 or 11, 64-bit. A graphics card or built-in graphics with up-to-date drivers. About 329 MB of free disk space. No internet needed after download."
 points:
@@ -37,9 +38,11 @@ how:
   - "Choose the number of laps, 5 to 8 boats, and Easy, Normal or Hard rivals."
 shot_height: 720
 shots:
-  - { src: /assets/img/games/kayal-rush/2.jpg, alt: "The boat passing thick palms and backwater houses" }
-  - { src: /assets/img/games/kayal-rush/3.jpg, alt: "Steering clear of water hyacinth in the backwaters" }
-  - { src: /assets/img/games/kayal-rush/4.jpg, alt: "The race screen with its five waterways" }
+  - { src: /assets/img/games/kayal-rush/2.jpg, alt: "The red snake boat close up, heading for a bamboo ramp" }
+  - { src: /assets/img/games/kayal-rush/3.jpg, alt: "A red snake boat racing down a palm-lined canal" }
+  - { src: /assets/img/games/kayal-rush/4.jpg, alt: "The boat passing thick palms and backwater houses" }
+  - { src: /assets/img/games/kayal-rush/5.jpg, alt: "Steering clear of water hyacinth in the backwaters" }
+  - { src: /assets/img/games/kayal-rush/6.jpg, alt: "The race screen with its five waterways" }
 controls:
   - { key: "W A S D or arrow keys", does: "Row, brake and steer" }
   - { key: "Shift", does: "Boost, when the bar has power" }
@@ -51,9 +54,8 @@ controls:
   - { key: "F", does: "Full screen" }
   - { key: "Controller", does: "Stick to steer, right trigger or A to row, X to boost, B to slide" }
 install:
-  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Kayal-Rush.zip</b>."
-  - "Open your Downloads folder, right-click the file, choose <b>Extract All</b>, then click <b>Extract</b>."
-  - "In the folder that opens, double-click <b>Kayal-Rush-Setup.exe</b>."
+  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Kayal-Rush-Setup.exe</b>."
+  - "Open your Downloads folder and double-click <b>Kayal-Rush-Setup.exe</b>."
   - "If Windows shows a blue \"Windows protected your PC\" message, follow the note below."
   - "Click <b>Next</b>. Read the licence, tick <b>I accept the terms of the License Agreement</b>, and click <b>Next</b>."
   - "On the next two screens you can leave everything as it is. Click <b>Next</b>, then <b>Install</b>."

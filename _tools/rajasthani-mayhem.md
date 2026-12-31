@@ -8,21 +8,22 @@ status: lab
 kind: 3D running game
 tagline: "A 25-level run through the bazaars of Rajasthan."
 screenshot: /assets/img/games/rajasthani-mayhem/1.jpg
-screenshot_alt: "The runner in a blue bazaar lane with an auto rickshaw and marigolds ahead"
+screenshot_alt: "Running past a painted sun and peacock wall in a blue lane"
 share_image: /assets/img/share/rajasthani-mayhem.jpg
 play: /play/rajasthani-mayhem/
-exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Rajasthani-Mayhem.zip
+exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Rajasthani-Mayhem-Setup.exe
 size: 113 MB
 version: "1.0.0"
 unsigned: true
 app: Rajasthani-Mayhem-Setup.exe
-sha256: 4035771099c162398666dbe8707f3c4c588b862cc634db3ae237bcc589c85eba
+sha256: 7a870ffe6c7717b4d24a5b49a9e0c368db87f4c7f7bc3f40fe2b05d0a254b288
 uninstall: "Rajasthani Mayhem"
 release: https://github.com/deepu07-rgb/games
 availability: Play in your browser, or download it for Windows
 runs_on: Windows 10 or 11, or a browser such as Chrome or Edge
 licence: Freeware for personal use. Commercial use is strictly prohibited.
 freeware: true
+all_in_one: true
 share_copies: true
 needs: "Windows 10 or 11, 64-bit. A graphics card or built-in graphics with up-to-date drivers. About 318 MB of free disk space. No internet needed after download."
 points:
@@ -38,8 +39,11 @@ how:
   - "You can start again from any level you have reached. Hard mode is faster and gives double marigolds."
 shot_height: 720
 shots:
-  - { src: /assets/img/games/rajasthani-mayhem/2.jpg, alt: "Jumping by a line of coloured saris hung across the street" }
-  - { src: /assets/img/games/rajasthani-mayhem/3.jpg, alt: "Running past painted walls, pots and shop awnings" }
+  - { src: /assets/img/games/rajasthani-mayhem/2.jpg, alt: "The spice bazaar with its kachori and bandhej saree shops" }
+  - { src: /assets/img/games/rajasthani-mayhem/3.jpg, alt: "Marigolds leading towards a line of saris to slide under" }
+  - { src: /assets/img/games/rajasthani-mayhem/4.jpg, alt: "The runner in a blue bazaar lane with an auto rickshaw and marigolds ahead" }
+  - { src: /assets/img/games/rajasthani-mayhem/5.jpg, alt: "Jumping by a line of coloured saris hung across the street" }
+  - { src: /assets/img/games/rajasthani-mayhem/6.jpg, alt: "Running past painted walls, pots and shop awnings" }
 controls:
   - { key: "← or A", does: "Move left" }
   - { key: "→ or D", does: "Move right" }
@@ -50,9 +54,8 @@ controls:
   - { key: "M", does: "Sound off and on" }
   - { key: "F11", does: "Full screen (Windows version)" }
 install:
-  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Rajasthani-Mayhem.zip</b>."
-  - "Open your Downloads folder, right-click the file, choose <b>Extract All</b>, then click <b>Extract</b>."
-  - "In the folder that opens, double-click <b>Rajasthani-Mayhem-Setup.exe</b>."
+  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Rajasthani-Mayhem-Setup.exe</b>."
+  - "Open your Downloads folder and double-click <b>Rajasthani-Mayhem-Setup.exe</b>."
   - "If Windows shows a blue \"Windows protected your PC\" message, follow the note below."
   - "Click <b>Next</b>. Read the licence, tick <b>I accept the terms of the License Agreement</b>, and click <b>Next</b>."
   - "On the next two screens you can leave everything as it is. Click <b>Next</b>, then <b>Install</b>."

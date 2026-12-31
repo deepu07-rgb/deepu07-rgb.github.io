@@ -10,18 +10,19 @@ tagline: "A platform adventure where matching tiles give you powers."
 screenshot: /assets/img/games/tile-runner/1.jpg
 screenshot_alt: "Miko the rabbit at the start of the Bamboo Path level"
 share_image: /assets/img/share/tile-runner.jpg
-exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Tile-Runner.zip
+exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Tile-Runner-Setup.exe
 size: 103 MB
 version: "1.0.0"
 unsigned: true
 app: Tile-Runner-Setup.exe
-sha256: d9fad320ba2e36f712287b5655521e7dec2acb9a915c9fdb9f728d2eb14592ae
+sha256: e23f7960ae8e19ed5b815a56f41f027f56754773f5890881693d7d4d51b3abf7
 uninstall: "Tile Runner"
 release: https://github.com/deepu07-rgb/games
 availability: Free download for Windows
 runs_on: Windows 10 or 11
 licence: Freeware for personal use. Commercial use is strictly prohibited.
 freeware: true
+all_in_one: true
 share_copies: true
 needs: "Windows 10 or 11, 64-bit. Graphics that support OpenGL 3.3. About 173 MB of free disk space. No internet needed after download."
 points:
@@ -38,8 +39,9 @@ how:
 shot_height: 661
 shots:
   - { src: /assets/img/games/tile-runner/2.jpg, alt: "Crossing a gap inside a protective bubble" }
-  - { src: /assets/img/games/tile-runner/3.jpg, alt: "Jumping up grassy steps with coins ahead" }
-  - { src: /assets/img/games/tile-runner/4.jpg, alt: "Choosing between Rumi, Miko, Bodo and Tavi" }
+  - { src: /assets/img/games/tile-runner/3.jpg, alt: "Miko at the edge of a gap, with coins over the water" }
+  - { src: /assets/img/games/tile-runner/4.jpg, alt: "Jumping up grassy steps with coins ahead" }
+  - { src: /assets/img/games/tile-runner/5.jpg, alt: "Choosing between Rumi, Miko, Bodo and Tavi" }
 controls:
   - { key: "A and D", does: "Run left and right (player 2: ← →)" }
   - { key: "W or Space", does: "Jump, hold to jump higher (player 2: ↑)" }
@@ -48,9 +50,8 @@ controls:
   - { key: "Q", does: "Other power (player 2: slash or Num 3)" }
   - { key: "P or Esc", does: "Pause" }
 install:
-  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Tile-Runner.zip</b>."
-  - "Open your Downloads folder, right-click the file, choose <b>Extract All</b>, then click <b>Extract</b>."
-  - "In the folder that opens, double-click <b>Tile-Runner-Setup.exe</b>."
+  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Tile-Runner-Setup.exe</b>."
+  - "Open your Downloads folder and double-click <b>Tile-Runner-Setup.exe</b>."
   - "If Windows shows a blue \"Windows protected your PC\" message, follow the note below."
   - "Click <b>Next</b>. Read the licence, tick <b>I accept the terms of the License Agreement</b>, and click <b>Next</b>."
   - "On the next two screens you can leave everything as it is. Click <b>Next</b>, then <b>Install</b>."

@@ -10,18 +10,19 @@ tagline: "The classic board game with choices, powers and a Snake King."
 screenshot: /assets/img/games/snakes-and-ladders-quest/1.jpg
 screenshot_alt: "Two dice in the tray as a green snake climbs the board and one player is frozen"
 share_image: /assets/img/share/snakes-and-ladders-quest.jpg
-exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Snakes-and-Ladders-Quest-Windows.zip
+exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Snakes-and-Ladders-Quest-Setup.exe
 size: 39 MB
 version: "1.0.0"
 unsigned: true
 app: Snakes-and-Ladders-Quest-Setup.exe
-sha256: 37fa189261ca295840038d3b9a1fb3ca2a6caffb635f219376ef580cba87cbf7
+sha256: 09a676881a013285f03844a064eea7b3febbd7e3dc22a084cb93b01e83c3bf3c
 uninstall: "Snakes and Ladders Quest"
 release: https://github.com/deepu07-rgb/games
 availability: Free download for Windows
 runs_on: Windows 10 or 11
 licence: Freeware for personal use. Commercial use is strictly prohibited.
 freeware: true
+all_in_one: true
 share_copies: true
 needs: "Windows 10 or 11, 64-bit. Graphics that support OpenGL 3.3. About 110 MB of free disk space. No internet needed after download."
 points:
@@ -44,9 +45,8 @@ controls:
   - { key: "Mouse, left click", does: "Everything: roll, choose a die, use a powerup and jump" }
   - { key: "Space", does: "Roll the dice" }
 install:
-  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Snakes-and-Ladders-Quest-Windows.zip</b>."
-  - "Open your Downloads folder, right-click the file, choose <b>Extract All</b>, then click <b>Extract</b>."
-  - "In the folder that opens, double-click <b>Snakes-and-Ladders-Quest-Setup.exe</b>."
+  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Snakes-and-Ladders-Quest-Setup.exe</b>."
+  - "Open your Downloads folder and double-click <b>Snakes-and-Ladders-Quest-Setup.exe</b>."
   - "If Windows shows a blue \"Windows protected your PC\" message, follow the note below."
   - "Click <b>Next</b>. Read the licence, tick <b>I accept the terms of the License Agreement</b>, and click <b>Next</b>."
   - "On the next two screens you can leave everything as it is. Click <b>Next</b>, then <b>Install</b>."

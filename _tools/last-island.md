@@ -10,18 +10,19 @@ tagline: "A turn-based race to escape a sinking island."
 screenshot: /assets/img/games/last-island/1.jpg
 screenshot_alt: "The Last Island title screen: a volcano, an airship and a purple octopus"
 share_image: /assets/img/share/last-island.jpg
-exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Last-Island.zip
+exe: https://github.com/deepu07-rgb/games/releases/download/v1.0/Last-Island-Setup.exe
 size: 46 MB
 version: "1.0.0"
 unsigned: true
 app: Last-Island-Setup.exe
-sha256: ca9517ea84453ec7d2f5060fbd37aaf8acc4b20a45bc95ba33dffc3c0b65e808
+sha256: 52b2267931cfa34052e9bb2ec2c97bd7747dade078fd8ce0971ccffb3f7e6014
 uninstall: "Last Island"
 release: https://github.com/deepu07-rgb/games
 availability: Free download for Windows
 runs_on: Windows 10 or 11
 licence: Freeware for personal use. Commercial use is strictly prohibited.
 freeware: true
+all_in_one: true
 share_copies: true
 needs: "Windows 10 or 11, 64-bit. Graphics that support OpenGL 3.3. About 116 MB of free disk space. No internet needed after download."
 points:
@@ -44,9 +45,8 @@ shots:
 controls:
   - { key: "Mouse, left click", does: "Choose a tile, an action or a button" }
 install:
-  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Last-Island.zip</b>."
-  - "Open your Downloads folder, right-click the file, choose <b>Extract All</b>, then click <b>Extract</b>."
-  - "In the folder that opens, double-click <b>Last-Island-Setup.exe</b>."
+  - "Press <b>Download for Windows</b> at the top of this page. The file is called <b>Last-Island-Setup.exe</b>."
+  - "Open your Downloads folder and double-click <b>Last-Island-Setup.exe</b>."
   - "If Windows shows a blue \"Windows protected your PC\" message, follow the note below."
   - "Click <b>Next</b>. Read the licence, tick <b>I accept the terms of the License Agreement</b>, and click <b>Next</b>."
   - "On the next two screens you can leave everything as it is. Click <b>Next</b>, then <b>Install</b>."

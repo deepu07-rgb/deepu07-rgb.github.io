@@ -13,6 +13,7 @@ exe: "https://github.com/deepu07-rgb/games/releases/download/v1.0/MyGame-Setup.e
 size: 85 MB
 version: "1.0"
 freeware: true          # shows the freeware notice
+all_in_one: true        # one .exe that needs no other program
 share_copies: true      # the licence lets people pass on unchanged copies
 needs: Windows 10 or 11, 64-bit. About 300 MB of free disk space.
 uninstall: Name in Installed apps

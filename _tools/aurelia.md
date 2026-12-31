@@ -22,6 +22,7 @@ availability: Free download for Windows
 runs_on: Windows 10 or 11
 licence: Freeware for personal use. Commercial use is strictly prohibited.
 freeware: true
+all_in_one: true
 share_copies: false
 needs: "Windows 10 or 11, 64-bit. A graphics card that supports Vulkan. About 290 MB of free disk space. No internet needed after download."
 tip: "If it runs slowly, press Esc, then Graphics, and switch from High to Light."

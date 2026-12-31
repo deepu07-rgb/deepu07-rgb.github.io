@@ -48,18 +48,16 @@
   /* the city */
   const pan = $('pan');
   if (pan) {
-    const city = pan.querySelector('.city'), lms = all('.lm', city); let picked = null;
-    pan.scrollLeft = (pan.scrollWidth - pan.clientWidth) * .42;
+    const city = pan, lms = all('.lm', pan); let picked = null; // the wide drawing and the upright one for phones
     const time = () => { const t = jodhpur(), m = t.getMinutes(), h = t.getHours() % 12 + m / 60;
       all('.hh', city).forEach(e => e.setAttribute('transform', `rotate(${h * 30})`)); all('.mh', city).forEach(e => e.setAttribute('transform', `rotate(${m * 6})`));
-      const c = city.querySelector('.lm-clock'); const s = t.toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' }); if (c) { c.dataset.name = `It's ${s} in Jodhpur`; c.dataset.note = 'The clock tower keeps real time. The finance desk is just below.' } };
+      const s = t.toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' }); all('.lm-clock', city).forEach(c => { c.dataset.name = `It's ${s} in Jodhpur`; c.dataset.note = 'The clock tower keeps real time. The finance desk is just below.' }) };
     time(); const tick = setInterval(() => city.isConnected ? time() : clearInterval(tick), 20000);
     const show = a => { if (picked === a) return; picked?.classList.remove('on'); picked = a; a.classList.add('on');
       $('rName').textContent = a.dataset.name; $('rNote').textContent = a.dataset.note; const st = $('rStat'); st.hidden = !a.dataset.status; st.textContent = a.dataset.status || '';
       $('rGo').href = a.getAttribute('href'); $('rGo').textContent = a.dataset.go };
-    lms.forEach(a => { a.addEventListener('pointerenter', e => e.pointerType !== 'touch' && show(a)); a.addEventListener('focus', () => show(a));
-      a.addEventListener('click', e => { if (!a.dataset.theme && matchMedia('(hover: none)').matches && a.dataset.armed !== '1') { e.preventDefault(); lms.forEach(x => x.dataset.armed = ''); a.dataset.armed = '1'; show(a) } }) });
-    if (matchMedia('(hover: none)').matches) $('rNote').textContent = 'Tap a building to look inside, and slide the city to look around.';
+    lms.forEach(a => { a.addEventListener('pointerenter', e => e.pointerType !== 'touch' && show(a)); a.addEventListener('focus', () => show(a)); });
+    if (matchMedia('(hover: none)').matches) $('rNote').textContent = 'Tap a building to look inside.';
   }
 
   /* inside a building */

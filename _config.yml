@@ -25,6 +25,8 @@ email: ""
 # message and opens your LinkedIn.
 contact_form: ""
 linkedin: https://www.linkedin.com/in/neeraj-purohit-a6985a114
+# Proves to Google Search Console that this site is yours. Keep it, or the listing loses its owner.
+google_verification: "edc3vsudgK6mGoEovLqSJcU77vEr6lZf1VE29Waxp_Y"
 photo: ""            # for example /assets/img/neeraj.jpg
 
 # true shows a note where something is still missing, such as hobbies on the CV.

@@ -4,7 +4,7 @@ layout: default
 {% assign st = page.status %}
 <article class="tool">
 <header class="phead s-{{ st }}"><div class="in{% if page.art %} two{% endif %}">
-<div>{% assign home = nil %}{% for h in site.themes %}{% assign hk = h.url | split: "/" | last %}{% if hk == page.theme %}{% assign home = h %}{% endif %}{% endfor %}{% unless home %}{% assign home = site.themes | where: "catch_all", true | first %}{% endunless %}<p class="crumb"><a href="{{ home.url | relative_url }}">{{ home.title }}</a></p>
+<div>{% assign home = nil %}{% for h in site.themes %}{% assign hk = h.url | split: "/" | last %}{% if hk == page.theme %}{% assign home = h %}{% endif %}{% endfor %}{% unless home %}{% assign home = site.themes | where: "catch_all", true | first %}{% endunless %}<nav class="crumb" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> <span aria-hidden="true">/</span> <a href="{{ home.url | relative_url }}">{{ home.title }}</a></nav>
 <h1>{% if page.logo %}<img src="{{ page.logo | relative_url }}" alt="" width="52" height="52">{% endif %}{{ page.title }}</h1>
 <p class="lead">{{ page.tagline }}</p>
 <p class="tags"><span class="st st-{{ st }}">{{ site.data.labels[st] }}</span><span>{{ page.kind }}</span></p>
@@ -20,6 +20,7 @@ layout: default
 </div>
 <aside class="facts"><h2>Details</h2><dl><dt>Status</dt><dd>{{ site.data.labels[st] }}</dd>{% if page.availability %}<dt>How to get it</dt><dd>{{ page.availability }}</dd>{% endif %}{% if page.runs_on %}<dt>Runs on</dt><dd>{{ page.runs_on }}</dd>{% endif %}{% if page.licence %}<dt>Licence</dt><dd>{{ page.licence }}</dd>{% endif %}</dl><div class="btns"><a class="btn alt" href="{{ '/contact/' | relative_url }}?about={{ page.title | url_encode }}">Ask Neeraj about it</a><button type="button" class="btn alt" data-share>Share {% include icon.html n="share" %}</button></div></aside>
 </div>
+{% assign hk = home.url | split: "/" | last %}{% assign sib = site.tools | where: "theme", hk | sort: "order" %}{% if sib.size > 1 %}<section class="in related"><h2>More in {{ home.title }}</h2><ul class="entries">{% for m in sib %}{% if m.url != page.url %}<li class="entry"><a href="{{ m.url | relative_url }}"><span class="k">{{ site.data.labels[m.status] }}</span><span><b>{{ m.title }}</b><span>{{ m.tagline }}</span></span></a></li>{% endif %}{% endfor %}</ul></section>{% endif %}
 {% assign ts = site.tools | sort: "order" %}{% for t in ts %}{% if t.url == page.url %}{% assign ni = forloop.index | modulo: ts.size %}{% endif %}{% endfor %}{% assign nx = ts[ni] %}
 <a class="next" href="{{ nx.url | relative_url }}"><span class="in"><small>Next</small><b>{{ nx.title }}</b><span>{{ nx.tagline }}</span></span></a>
 </article>

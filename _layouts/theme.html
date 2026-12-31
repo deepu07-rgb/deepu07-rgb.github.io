@@ -1,6 +1,6 @@
 ---
 layout: default
 ---
-<header class="phead"><div class="in"><p class="crumb"><a href="{{ '/' | relative_url }}">Back to the city</a></p><h1>{{ page.title }}</h1><p class="lead">{{ page.tagline }}</p></div></header>
-<div class="in">{{ content }}{% include inside.html t=page %}
+<header class="phead"><div class="in"><nav class="crumb" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> <span aria-hidden="true">/</span> <a href="{{ '/tools/' | relative_url }}">Tools</a></nav><h1>{{ page.title }}</h1><p class="lead">{{ page.tagline }}</p></div></header>
+<div class="in">{{ content }}<h2>Inside this building</h2>{% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}{% include inside.html t=page %}
 <p class="others">{% assign hs = site.themes | sort: "order" %}Other buildings: {% for h in hs %}{% if h.url != page.url %}<a href="{{ h.url | relative_url }}">{{ h.title }}</a> {% endif %}{% endfor %}</p></div>

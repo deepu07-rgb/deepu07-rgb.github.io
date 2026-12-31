@@ -16,6 +16,7 @@
 <link rel="canonical" href="{{ here }}">
 {% if page.sitemap == false or page.draft %}<meta name="robots" content="noindex">
 {% else %}<meta name="robots" content="index,follow,max-image-preview:large">
+{% endif %}{% if site.google_verification and site.google_verification != "" and page.url == "/" %}<meta name="google-site-verification" content="{{ site.google_verification }}">
 {% endif %}<meta name="author" content="{{ site.name }}">
 <meta property="og:type" content="{% if isart %}article{% elsif page.url == '/' %}website{% elsif page.url == '/cv/' %}profile{% else %}website{% endif %}">
 <meta property="og:site_name" content="{{ site.name }}">
@@ -47,7 +48,7 @@
 {%- if page.play or page.file or page.mega and page.mega != "" -%},"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}{%- endif -%},"author":{"@id":{{ me | jsonify }}}}
 {%- endif -%}
 {%- if page.url != "/" and page.permalink != "/404.html" -%}
-{%- assign up = nil -%}{%- assign upu = nil -%}{%- if sec == "tools" -%}{%- assign up = "Tools" -%}{%- assign upu = "/tools/" -%}{%- elsif isart -%}{%- assign up = "Library" -%}{%- assign upu = "/library/" -%}{%- endif -%},
+{%- assign up = nil -%}{%- assign upu = nil -%}{%- if sec == "tools" -%}{%- assign up = "Tools" -%}{%- assign upu = "/tools/" -%}{%- for h in site.themes -%}{%- assign hk = h.url | split: "/" | last -%}{%- if hk == page.theme -%}{%- assign up = h.title -%}{%- assign upu = h.url -%}{%- endif -%}{%- endfor -%}{%- elsif sec == "themes" -%}{%- assign up = "Tools" -%}{%- assign upu = "/tools/" -%}{%- elsif isart -%}{%- assign up = "Library" -%}{%- assign upu = "/library/" -%}{%- endif -%},
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":{{ site.url | append: "/" | jsonify }}},{% if up %}{"@type":"ListItem","position":2,"name":"{{ up }}","item":{{ upu | absolute_url | jsonify }}},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }}}{% else %}{"@type":"ListItem","position":2,"name":{{ page.title | jsonify }}}{% endif %}]}
 {%- endif -%}
 ]}

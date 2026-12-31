@@ -73,7 +73,7 @@ padhne banane khelne lene kya hai hain ka ki ke ko se mein me par aur ya bhi hi 
     const idf = c => Math.log(1 + docs.length / ((df[c] || 0) + .5)), avg = docs.reduce((a, d) => a + d.n, 0) / docs.length;
     let last = null;
 
-    const links = (t, hi) => [t.play && to(hi ? 'खेलें' : 'Play it', t.play), t.file && { ...to(hi ? 'डाउनलोड करें' : 'Download', t.file), file: true }, t.mega && to(hi ? 'MEGA से डाउनलोड' : 'Download from MEGA', t.mega), t.repo && to('GitHub', t.repo), to(hi ? t.t + ' का पेज' : 'About ' + t.t, t.u)].filter(Boolean);
+    const links = (t, hi) => [t.play && to(hi ? 'खेलें' : 'Play it', t.play), t.exe && to(hi ? 'Windows के लिए डाउनलोड' : 'Download for Windows', t.exe), t.file && { ...to(hi ? 'डाउनलोड करें' : 'Download', t.file), file: true }, t.mega && to(hi ? 'MEGA से डाउनलोड' : 'Download from MEGA', t.mega), t.repo && to('GitHub', t.repo), to(hi ? t.t + ' का पेज' : 'About ' + t.t, t.u)].filter(Boolean);
     const say = (l, en, hi, go = []) => ({ lang: l, text: [].concat(l === 'hi' ? hi : en).filter(Boolean), go: go.filter(Boolean) });
 
     const aboutTool = (t, l, extra, has, who) => {

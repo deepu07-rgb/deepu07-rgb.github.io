@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Play Rishikesh Rafting Fun | Neeraj Purohit</title><meta name="description" content="Race a raft down the Ganga in Rishikesh Rafting Fun, a free 3D white-water game with rapids, power-ups and missions. Play in your browser or on Windows."><link rel="canonical" href="https://neerajpurohit.in/tools/rishikesh-rafting-fun/"><meta property="og:title" content="Play Rishikesh Rafting Fun"><meta property="og:image" content="https://neerajpurohit.in/assets/img/share/rishikesh-rafting-fun.jpg">
+<style>
+@font-face{font-family:T;src:url(f/title.ttf)}
+@font-face{font-family:B;src:url(f/text.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#0c2a30;color:#fff;font:600 15px B,system-ui,sans-serif;user-select:none;-webkit-user-select:none;touch-action:none}
+#view,#view canvas{position:fixed;inset:0;display:block}
+[hidden]{display:none!important}
+h1,h2,.big,#pos,#count,#cmdText{font-family:T,B,sans-serif;font-weight:400}
+button{font:700 15px B,system-ui,sans-serif;color:#fff;background:#1d5961;border:2px solid #3b8a90;border-radius:12px;padding:9px 18px;cursor:pointer}
+button:hover,button:focus-visible{background:#277a80;outline:none;border-color:#ffd45c}
+button.big{background:#e8601c;border-color:#ffb16a;font-size:22px;font-weight:400;padding:11px 30px}
+button.big:hover{background:#ff7426}
+#loading{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:linear-gradient(#0e3b46,#08222a);text-align:center;padding:20px;transition:opacity .6s}
+#loading.done{opacity:0;pointer-events:none}
+#loading .logo{width:auto;height:auto;max-height:min(52vh,440px);max-width:90vw}
+.track{width:min(420px,80vw);height:12px;border-radius:8px;background:#06181d;overflow:hidden;border:1px solid #2f6b72}
+#bar{height:100%;width:2%;background:linear-gradient(90deg,#38b7a4,#ffd45c);transition:width .25s}
+#dev{font-size:14px;color:#ffe9b0;margin-top:14px}
+.card.main .logo{display:block;width:auto;height:auto;max-width:100%;max-height:min(33vh,270px);margin:0 auto;flex:none}
+#screen{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;gap:8px}
+#screen.setup{background:rgba(4,20,26,.55)}
+#screen.menu{align-items:flex-start;padding-left:clamp(12px,6vw,90px)}
+.card{background:rgba(9,38,46,.9);border:2px solid #2f7a80;border-radius:20px;padding:20px 24px;max-height:calc(100% - 40px);overflow:auto;touch-action:pan-y;box-shadow:0 18px 60px rgba(0,0,0,.45)}
+.card.main{display:flex;flex-direction:column;gap:9px;width:min(360px,100%);text-align:center}
+.card.wide{width:min(660px,100%)}
+h1{font-size:clamp(34px,6vw,54px);color:#ffd45c;line-height:1}
+h2{font-size:30px;color:#ffd45c;margin-bottom:12px}
+.tag{color:#cfeeea;margin-bottom:6px}
+.best{color:#ffe9b0;font-size:13px}
+.dev{position:fixed;right:14px;bottom:10px;text-align:right;font-size:12px;color:#fff;text-shadow:0 1px 4px #000,0 0 3px #000}
+.row{display:flex;align-items:center;gap:12px;margin:8px 0;flex-wrap:wrap}
+.row label{width:110px;color:#9fd8d2}
+.row input[type=range]{flex:1;min-width:160px;accent-color:#ffd45c}
+.chip{padding:5px 13px;margin:2px;font-size:14px}
+.chip.on{background:#ffd45c;color:#14333a;border-color:#fff}
+.hint{color:#9fd8d2;margin:12px 0 6px;font-size:13px}
+.names{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:6px}
+.names span{display:flex;align-items:center;gap:7px}
+.names i{width:14px;height:14px;border-radius:50%;flex:none;border:2px solid #fff}
+.names input{width:100%;min-width:0;background:#06222a;border:1px solid #2f6b72;border-radius:8px;color:#fff;font:600 14px B,sans-serif;padding:6px 8px;user-select:text;-webkit-user-select:text}
+.keys{display:grid;grid-template-columns:1fr auto 1fr auto;gap:5px 10px;align-items:center;font-size:14px}
+.buttons{display:flex;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
+.mission{display:flex;width:100%;gap:12px;align-items:center;margin-bottom:8px;text-align:left}
+.mission b{width:130px;flex:none}.mission span{flex:1;font-weight:600;color:#cfeeea}.mission em{color:#ffd45c;font-style:normal;letter-spacing:2px}
+.text p{margin-bottom:9px;line-height:1.5;font-weight:600}
+kbd{display:inline-block;min-width:24px;text-align:center;background:#fff;color:#14333a;border-radius:6px;padding:0 6px;font:700 13px B,sans-serif}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td{padding:5px 8px;border-bottom:1px solid #215159}
+tr.me{background:rgba(255,212,92,.22);color:#ffe9a8}
+.powers{display:grid;grid-template-columns:1fr 1fr;gap:5px 14px;margin:0 0 10px;font-size:13px}
+.powers span{display:block;line-height:1.35}.powers em{font-style:normal;margin-right:5px}.powers b{color:#ffd45c}
+@media (max-width:620px){.powers{grid-template-columns:1fr}}
+.stars{font-size:46px;color:#ffd45c;letter-spacing:6px}
+#screen.aarti{justify-content:flex-end;pointer-events:none;background:linear-gradient(transparent 68%,rgba(5,8,26,.75))}
+#screen.aarti button{pointer-events:auto;position:fixed;right:16px;top:14px;opacity:.85}
+#caption{font:400 clamp(18px,3.2vw,30px) T,sans-serif;color:#ffe3a0;text-align:center;text-shadow:0 2px 10px #000;margin-bottom:5vh;padding:0 16px}
+#hud{position:fixed;inset:0;pointer-events:none;z-index:5;text-shadow:0 2px 5px rgba(0,0,0,.85)}
+.panel{background:rgba(7,32,40,.62);border-radius:14px;padding:8px 14px}
+#tl{position:absolute;left:12px;top:12px}
+#pos{font-size:34px;color:#ffd45c;line-height:1.05}
+#lap{font-size:17px}
+#tr{position:absolute;right:12px;top:12px;text-align:right}
+#clock{font:400 26px T,sans-serif}
+#sub{font-size:12px;color:#cfeeea}
+#map{position:absolute;right:12px;top:80px;width:170px;height:170px;opacity:.94}
+#bl{position:absolute;left:12px;bottom:12px;width:220px}
+.meter{display:flex;align-items:center;gap:8px;font-size:12px;margin:3px 0}
+.meter span{width:54px}
+.meter div{flex:1;height:10px;background:rgba(0,0,0,.5);border-radius:6px;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:6px}
+#health{background:#5fd36a}#balance{background:#4cc3ff}#stamina{background:#ffc23d}
+.meter.low i{background:#ff4d3d!important}
+#speed{font:400 20px T,sans-serif;margin-bottom:2px}
+#item{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:#ffd45c;color:#14333a;border-radius:14px;padding:8px 16px;text-shadow:none;white-space:nowrap;font-weight:700}
+#item:empty,#rapid:empty{display:none}
+#rapid{position:absolute;left:50%;top:12px;transform:translateX(-50%);background:rgba(190,58,30,.88);border-radius:20px;padding:5px 16px;white-space:nowrap}
+#cmd{position:absolute;left:50%;top:19%;transform:translateX(-50%);text-align:center;background:rgba(7,28,36,.85);border:3px solid #ffd45c;border-radius:18px;padding:10px 26px;min-width:290px}
+#cmdText{font-size:clamp(24px,4.4vw,40px);color:#fff;white-space:nowrap}
+#cmdKey{color:#ffd45c;font-size:14px}
+#cmd div{height:8px;background:rgba(0,0,0,.5);border-radius:5px;margin-top:6px;overflow:hidden}
+#cmdBar{display:block;height:100%;background:#ffd45c}
+#count{position:absolute;left:0;right:0;top:30%;text-align:center;font-size:clamp(54px,12vw,120px);color:#ffd45c}
+#toasts{position:absolute;left:0;right:0;top:34%;display:flex;flex-direction:column;align-items:center;gap:6px}
+#toasts div{background:rgba(7,32,40,.82);border-radius:20px;padding:6px 18px;animation:pop 2.6s forwards}
+#toasts .good{color:#a6ffb0}#toasts .bad{color:#ff9d86}#toasts .big{font:400 26px T,sans-serif;color:#ffd45c}
+@keyframes pop{0%{opacity:0;transform:scale(.8)}8%{opacity:1;transform:scale(1)}80%{opacity:1}100%{opacity:0;transform:translateY(-14px)}}
+#touch{position:fixed;inset:auto 0 0 0;z-index:6;display:flex;justify-content:space-between;align-items:flex-end;padding:14px;pointer-events:none}
+#touch div{display:flex;gap:10px;align-items:flex-end}
+#touch button{pointer-events:auto;width:70px;height:70px;border-radius:50%;padding:0;background:rgba(10,50,60,.7);font-size:22px;touch-action:none}
+#touch button.on{background:#e8601c}
+#touch button[data-k=paddle]{width:90px;height:90px;font-size:15px;background:rgba(232,96,28,.8)}
+#touch button[data-k=pause]{position:fixed;left:50%;bottom:auto;top:44px;transform:translateX(-50%);width:42px;height:42px;font-size:15px}
+@media (pointer:coarse){#bl{bottom:100px;width:170px}#item{bottom:116px}}
+@media (max-width:700px),(max-height:520px){#map{width:110px;height:110px;top:68px}#pos{font-size:24px}#clock{font-size:19px}#bl{width:160px}.keys{grid-template-columns:1fr auto}#cmd{top:22%}.card{padding:14px 16px}h2{font-size:24px}.card.main{gap:6px}.card.main .logo{max-height:26vh}.card.main .tag{display:none}#loading{gap:8px;padding:8px}#loading .logo{max-height:46vh}#dev{margin-top:2px}.card.main button{padding:6px 14px}.dev{font-size:10px}}
+</style>
+</head>
+<body>
+<div id="view"></div>
+<div id="hud" hidden>
+  <div id="tl" class="panel"><div id="pos"></div><div id="lap"></div></div>
+  <div id="tr" class="panel"><div id="clock"></div><div id="sub"></div></div>
+  <canvas id="map" width="220" height="220"></canvas>
+  <div id="rapid"></div>
+  <div id="count"></div>
+  <div id="toasts"></div>
+  <div id="cmd" hidden><p id="cmdText"></p><p id="cmdKey"></p><div><i id="cmdBar"></i></div></div>
+  <div id="bl" class="panel"><div id="speed"></div>
+    <div class="meter"><span>Raft</span><div><i id="health"></i></div></div>
+    <div class="meter"><span>Balance</span><div><i id="balance"></i></div></div>
+    <div class="meter"><span>Stamina</span><div><i id="stamina"></i></div></div></div>
+  <div id="item"></div>
+</div>
+<div id="touch" hidden>
+  <div><button data-k="left" aria-label="Left">◀</button><button data-k="right" aria-label="Right">▶</button></div>
+  <button data-k="pause" aria-label="Pause">❚❚</button>
+  <div><button data-k="use" aria-label="Power-up">★</button><button data-k="down" aria-label="Get down">▼</button><button data-k="paddle">PADDLE</button></div>
+</div>
+<div id="screen" hidden></div>
+<div id="loading">
+  <img class="logo" src="logo.webp" alt="Rishikesh Rafting Fun" width="720" height="648">
+  <div class="track"><div id="bar"></div></div>
+  <p id="loadText">Pumping up the rafts…</p>
+  <p id="dev"></p>
+  <p style="font-size:12px;color:#9fd8d2">Freeware by Neeraj Purohit. Commercial use is strictly prohibited.</p>
+</div>
+<script src="game.js"></script>
+</body>
+</html>

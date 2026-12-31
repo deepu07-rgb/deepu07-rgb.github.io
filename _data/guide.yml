@@ -9,6 +9,14 @@ name: Mithu
 name_hi: मिट्ठू
 
 answers:
+  - ask: [windows protected, protected your pc, smartscreen, more info run, run anyway, unknown publisher, windows warning, विंडोज चेतावनी]
+    en: The games have no paid Windows certificate, so Windows may show a blue "Windows protected your PC" box. If you downloaded the game from this site or Neeraj's GitHub, click "More info", then "Run anyway". Leave your antivirus on.
+    hi: इन गेम के पास Windows का सशुल्क सर्टिफ़िकेट नहीं है, इसलिए नीला "Windows protected your PC" बॉक्स आ सकता है। अगर आपने गेम इसी साइट या नीरज के GitHub से लिया है, तो "More info" और फिर "Run anyway" दबाइए। एंटीवायरस चालू रखिए।
+    link: { to: /themes/games/, label: See the games, label_hi: गेम देखें }
+  - ask: [play online, game online, play browser, games browser, browser game, ऑनलाइन गेम, ब्राउज़र गेम]
+    en: Four games play in your browser. They are Himachal Rider, Kayal Rush, Rajasthani Mayhem and Rishikesh Rafting Fun. A computer with Chrome or Edge works best.
+    hi: "चार गेम ब्राउज़र में चलते हैं: Himachal Rider, Kayal Rush, Rajasthani Mayhem और Rishikesh Rafting Fun। Chrome या Edge वाला कंप्यूटर सबसे अच्छा है।"
+    link: { to: /themes/games/, label: See the games, label_hi: गेम देखें }
   - ask: [who is neeraj, about neeraj, tell me neeraj, what does neeraj do, neeraj work, नीरज कौन, नीरज बारे, नीरज काम, who made this, who made website, यह साइट किसने]
     en: Neeraj Purohit is a finance and administration professional in Jodhpur, with twenty years in public finance. Neeraj looks after a ₹300 crore budget covering more than 3,000 staff, and builds software that works offline in Hindi and English.
     hi: नीरज पुरोहित जोधपुर में वित्त और प्रशासन के पेशेवर हैं, सरकारी वित्त में बीस साल के अनुभव के साथ। काम 3,000 से ज़्यादा कर्मचारियों के ₹300 करोड़ के बजट का है, और साथ में हिंदी और English वाले ऑफ़लाइन सॉफ़्टवेयर बनाने का।

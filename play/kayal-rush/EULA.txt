@@ -1,0 +1,82 @@
+﻿KAYAL RUSH
+END USER LICENSE AGREEMENT (EULA) AND TERMS OF USE
+
+Version 1.1, December 2026
+
+Developed by: Neeraj Purohit
+Website: neerajpurohit.in/contact
+
+IN SHORT
+The game is free to play. Commercial use is prohibited.
+The full terms are below.
+
+Please read this agreement before you install or play the game. By installing
+or playing the game you accept it. If you do not accept it, do not install or
+play the game.
+
+1. THE GAME
+"The Game" means Kayal Rush, including its program, courses, artwork, boats,
+sounds and texts, and any updates. "The Developer" means Neeraj Purohit.
+"You" means the person who installs or plays the Game.
+
+2. WHAT YOU MAY DO
+The Developer gives you a free, personal, non-exclusive, non-transferable
+permission, which can be withdrawn under section 6, to:
+  a) install and play the Game on any number of devices that you use;
+  b) play it with family and friends;
+  c) give unchanged copies of this installer to other people free of charge,
+     together with this agreement.
+You do not have to pay to play the Game.
+
+3. WHAT YOU MAY NOT DO
+Commercial use of the Game is prohibited. Without written permission from the
+Developer you may not:
+  a) sell, rent, lease or license the Game, or charge money for access to it;
+  b) use the Game to earn money, for example with advertising, paid events,
+     paid downloads or as part of a product or service that is sold;
+  c) change the Game, or publish changed versions of it;
+  d) take the Game apart to copy its program or its original artwork or
+     sounds, except where the law allows this;
+  e) remove or change the Developer's name, email address or notices;
+  f) present the Game as your own work.
+To ask for permission, write to neerajpurohit.in/contact.
+
+4. OWNERSHIP
+The Game is licensed to you, not sold. The Developer keeps all rights in the
+Game that are not given to you here.
+
+5. PARTS MADE BY OTHERS
+The Game contains software, pictures, a body model and lettering made by other
+people. They remain under their own licences, which are listed in the file
+THIRD-PARTY-NOTICES.txt. Nothing in this agreement limits the rights that
+those licences give you for those parts.
+
+6. END OF THIS AGREEMENT
+This agreement ends if you break its terms. You must then stop using the Game
+and delete your copies. You may end it at any time by uninstalling the Game.
+
+7. PRIVACY
+The Game does not collect or send any personal data, and the installed version
+works without the internet. The team and player names you type, your crews'
+dress, your settings, best times and trophies are saved only on your own device.
+
+8. NO WARRANTY
+The Game is provided free of charge and "as is", without warranties of any
+kind, as far as the law allows. The Developer does not promise that the Game
+is free of errors or works on every device.
+
+9. LIABILITY
+As far as the law allows, the Developer is not liable for damage or loss that
+results from installing or using the Game. This agreement does not limit any
+liability or any consumer right that cannot be limited by law.
+
+10. GENERAL
+The places in the Game are inspired by the backwaters of Kerala. Some teams
+carry the names of real places there. The crews, people and events are
+invented, and the Game is not connected with any real boat club, race or
+authority.
+If one part of this agreement is not valid, the other parts still apply.
+
+Questions about this agreement: neerajpurohit.in/contact
+Copyright (c) 2026 Neeraj Purohit. All rights reserved, except as stated in
+section 5.

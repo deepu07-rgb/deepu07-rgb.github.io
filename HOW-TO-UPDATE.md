@@ -15,6 +15,15 @@ Each building is a **theme**, not a single tool. When you add a tool, a new wind
 
 A tool with no theme, or a misspelt one, appears in the Workshop, so it never gets lost.
 
+## Add a game
+
+1. Put the Windows file on a Release of your `games` repository on GitHub, and copy its link.
+2. Upload the screenshots to `assets/img/games/my-game`.
+3. In `_tools`, create `my-game.md` from `templates/new-game.md`. The page builds the buttons, install steps, the Windows note and the freeware notice from it.
+4. Do the same in `_downloads`, copying another game's file there.
+
+If the game runs in a browser, upload its web files to `play/my-game` and add `play: /play/my-game/`.
+
 ## Tools you're still building
 
 Open the theme's file in `_themes` and add a line under `coming:` that says what it's for, without its name. It shows as "Being built". Delete the line when the tool itself is ready.

@@ -1,14 +1,19 @@
 ---
 title: Games
-description: "Neel Gali, a 3D game set in the blue lanes of an old Rajasthani city that you can play in your browser, and free parts for making your own games."
-seo_title: "Browser games and free game parts"
+description: "Eight free games by Neeraj Purohit for Windows. Four of them, set in Himachal, Kerala, Rajasthan and Rishikesh, also play in your browser."
+seo_title: "Free games for Windows and the browser"
 order: 3
 color: yellow
-art: gali
-tagline: Games I make for fun, and free parts for anyone who wants to make their own.
+art: games
+share_image: /assets/img/share/games.jpg
+tagline: Free games for Windows, and four you can play right here in your browser.
 coming:
-  - New games for the browser and for Windows
-hi: "शौक़ से बनाए गए गेम, और अपना गेम बनाने वालों के लिए मुफ़्त सामान।"
+  - More games for Windows
+redirect_from:
+  - /tools/neel-gali/
+  - /tools/game-toolkit/
+  - /play/neel-gali/
+hi: "Windows के लिए मुफ़्त गेम, जिनमें से चार सीधे ब्राउज़र में खेले जा सकते हैं।"
 hi_coming:
-  - "ब्राउज़र और Windows के लिए नए गेम"
+  - "Windows के लिए और गेम"
 ---

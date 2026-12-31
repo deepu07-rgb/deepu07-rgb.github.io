@@ -47,10 +47,11 @@ collections:
   reports: { output: true, permalink: "/library/:name/" }
   downloads: { output: false }
 defaults:
+  - { scope: { path: play }, values: { sitemap: false } }
   - { scope: { path: "" }, values: { image: /assets/img/social.png } }
   - { scope: { path: "", type: themes }, values: { layout: theme } }
   - { scope: { path: "", type: tools }, values: { layout: tool, status: ready } }
   - { scope: { path: "", type: posts }, values: { layout: article, kind: Blog } }
   - { scope: { path: "", type: reports }, values: { layout: article, kind: Report } }
-plugins: [jekyll-seo-tag, jekyll-sitemap, jekyll-feed]
+plugins: [jekyll-seo-tag, jekyll-sitemap, jekyll-feed, jekyll-redirect-from]
 exclude: [README.md, HOW-TO-UPDATE.md, templates]
